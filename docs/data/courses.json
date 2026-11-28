@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T11:21:36.327393+00:00",
+  "updated": "2026-11-28T19:33:11.988955+00:00",
   "count": 374,
   "course_count": 204,
   "news_count": 170,
@@ -1275,6 +1275,16 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/928bef7953b94372a03205a8654a5a6a"
     },
     {
+      "id": "e1126a7857bd",
+      "title": "家庭醫學與基層醫療（月刊）通訊積分11511",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/daefd58290b7468884e53bfdc4996553"
+    },
+    {
       "id": "aa7fdbf6d622",
       "title": "115年繼續教育-下",
       "source": "台灣家庭醫學醫學會",
@@ -1303,16 +1313,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/03ec0502b7ae401e9f52661c617b3baa"
-    },
-    {
-      "id": "58c831da0dc2",
-      "title": "臺中市醫師公會學術演講會(實體+視訊)",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/ad2067be3151413e9ba2b8441e8e38a6"
     },
     {
       "id": "503b75c6137c",
@@ -3132,7 +3132,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=c6ee0a4f6&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=372280c85&_ss=r"
     },
     {
       "id": "5224942b5b77",
@@ -3142,7 +3142,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=c6ee0a4f6&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=372280c85&_ss=r"
     },
     {
       "id": "ca8d21614ded",
@@ -3152,7 +3152,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=c6ee0a4f6&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=372280c85&_ss=r"
     },
     {
       "id": "25270ec14c56",
