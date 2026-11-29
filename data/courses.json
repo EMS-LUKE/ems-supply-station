@@ -1,29 +1,9 @@
 {
-  "updated": "2026-11-28T19:33:11.988955+00:00",
-  "count": 374,
-  "course_count": 204,
+  "updated": "2026-11-29T01:54:54.414189+00:00",
+  "count": 372,
+  "course_count": 202,
   "news_count": 170,
   "items": [
-    {
-      "id": "c88c1e48ee93",
-      "title": "2026/11/28-11/29 WFA兩天初階野外急救訓練(北部場)",
-      "source": "米亞桑戶外中心",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": "2026-11-28",
-      "deadline": null,
-      "url": "https://miasan.com/event/wfa20261128/"
-    },
-    {
-      "id": "d4f2fc16cf15",
-      "title": "2026/11/28-11/29 WFA(Wilderness First- Aid)初級野外急救訓練",
-      "source": "小島探險",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": "2026-11-28",
-      "deadline": null,
-      "url": "https://www.formosa-adventure.com/product_description.php?PNo=99"
-    },
     {
       "id": "85eff4d1e425",
       "title": "2026年冬季學術討論會暨1119台灣急診日 社團法人台灣急診醫學會、中山醫學大學附設醫院急診部",
@@ -33,16 +13,6 @@
       "date": "2026-11-29",
       "deadline": "2026-11-29",
       "url": "https://www.sem.org.tw/Activity/A/Details/33128"
-    },
-    {
-      "id": "1f12f73aad4c",
-      "title": "新生兒高級救命術(NRP)訓練課程(不對外開放)",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-29",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28425"
     },
     {
       "id": "dc2de2f45b01",
@@ -85,16 +55,6 @@
       "url": "https://miasan.com/event/wafa20261205/"
     },
     {
-      "id": "eb8b35146c38",
-      "title": "115年會暨學術研討會",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-06",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28402"
-    },
-    {
       "id": "a7e9b7c48a09",
       "title": "新生兒高級救命術(NRP)訓練課程",
       "source": "台灣新生兒科醫學會",
@@ -103,6 +63,16 @@
       "date": "2026-12-06",
       "deadline": null,
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28426"
+    },
+    {
+      "id": "eb8b35146c38",
+      "title": "115年會暨學術研討會",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-06",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28402"
     },
     {
       "id": "7ea067dd1126",
@@ -3132,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=372280c85&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=75115074b&_ss=r"
     },
     {
       "id": "5224942b5b77",
@@ -3142,7 +3112,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=372280c85&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=75115074b&_ss=r"
     },
     {
       "id": "ca8d21614ded",
@@ -3152,7 +3122,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=372280c85&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=75115074b&_ss=r"
     },
     {
       "id": "25270ec14c56",
@@ -3393,6 +3363,26 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005039~finally-a-use-for-balloons-extended-automated-endovascular"
+    },
+    {
+      "id": "c88c1e48ee93",
+      "title": "2026/11/28-11/29 WFA兩天初階野外急救訓練(北部場)",
+      "source": "米亞桑戶外中心",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": "2026-11-28",
+      "deadline": null,
+      "url": "https://miasan.com/event/wfa20261128/"
+    },
+    {
+      "id": "d4f2fc16cf15",
+      "title": "2026/11/28-11/29 WFA(Wilderness First- Aid)初級野外急救訓練",
+      "source": "小島探險",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": "2026-11-28",
+      "deadline": null,
+      "url": "https://www.formosa-adventure.com/product_description.php?PNo=99"
     },
     {
       "id": "8143d94443e7",
@@ -3733,16 +3723,6 @@
       "date": "2026-10-30",
       "deadline": "2026-10-30",
       "url": "http://www.trauma.org.tw/news/index.asp?/82.html"
-    },
-    {
-      "id": "17ea83fa3158",
-      "title": "從醫院到疾病照護網絡：TEMA 推動疾病照護風險管理與緊急應變規劃實務課程",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2026-10-29",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/10/tema.html"
     }
   ]
 }
