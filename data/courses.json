@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-29T01:54:54.414189+00:00",
-  "count": 372,
-  "course_count": 202,
+  "updated": "2026-11-29T11:27:37.429609+00:00",
+  "count": 371,
+  "course_count": 201,
   "news_count": 170,
   "items": [
     {
@@ -13,16 +13,6 @@
       "date": "2026-11-29",
       "deadline": "2026-11-29",
       "url": "https://www.sem.org.tw/Activity/A/Details/33128"
-    },
-    {
-      "id": "dc2de2f45b01",
-      "title": "優化兒童醫療照護 核心醫院計畫-學術討論會",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-29",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28415"
     },
     {
       "id": "a2814db719a3",
@@ -55,16 +45,6 @@
       "url": "https://miasan.com/event/wafa20261205/"
     },
     {
-      "id": "a7e9b7c48a09",
-      "title": "新生兒高級救命術(NRP)訓練課程",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-06",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28426"
-    },
-    {
       "id": "eb8b35146c38",
       "title": "115年會暨學術研討會",
       "source": "台灣新生兒科醫學會",
@@ -73,6 +53,16 @@
       "date": "2026-12-06",
       "deadline": null,
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28402"
+    },
+    {
+      "id": "a7e9b7c48a09",
+      "title": "新生兒高級救命術(NRP)訓練課程",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-06",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28426"
     },
     {
       "id": "7ea067dd1126",
@@ -1265,24 +1255,24 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
     },
     {
-      "id": "16126792baa5",
-      "title": "2026 TSOC Acute Coronary Syndrome Symposium Acute Coronary Syndrome in the Current Era: An Updated Analysis from the T-FORMOSA Study",
+      "id": "34dac2a4928e",
+      "title": "慢性腎臟病全面心腎保護_nsMRA 的最新關鍵實證",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/0f25440dc5c440529c54de941f379b95"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/35db11e1b4e2414195c6d5a2905b3df7"
     },
     {
-      "id": "cc5f2b48c0e6",
-      "title": "EMPOWER CKLM Summit－線上視訊【線上報名網址:https://webapp.spotme.com/login/biengage/20261129-CKM-Webinar】",
+      "id": "0075bc359844",
+      "title": "臺灣礦工醫院12月在職教育-糖尿病治療新趨勢",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/03ec0502b7ae401e9f52661c617b3baa"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/f811dc0904bd492e8c6fd55ba347896a"
     },
     {
       "id": "503b75c6137c",
@@ -3102,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=75115074b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=d34950056&_ss=r"
     },
     {
       "id": "5224942b5b77",
@@ -3112,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=75115074b&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=d34950056&_ss=r"
     },
     {
       "id": "ca8d21614ded",
@@ -3122,7 +3112,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=75115074b&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=d34950056&_ss=r"
     },
     {
       "id": "25270ec14c56",
