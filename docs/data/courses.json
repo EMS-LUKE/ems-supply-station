@@ -1,9 +1,39 @@
 {
-  "updated": "2026-11-30T02:28:46.093723+00:00",
-  "count": 369,
-  "course_count": 201,
-  "news_count": 168,
+  "updated": "2026-11-30T12:54:05.329256+00:00",
+  "count": 376,
+  "course_count": 207,
+  "news_count": 169,
   "items": [
+    {
+      "id": "f4e522d202de",
+      "title": "轉知 衛福部疾管署-公費流感抗病毒藥劑擴大使用條件適用期限延長至115年11月30日止",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-11-30",
+      "deadline": "2026-11-30",
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/e6146e0283544650b14a8c73d6a07840"
+    },
+    {
+      "id": "20f76c03a8f2",
+      "title": "【1151206梯次】北區 初級救護技術員(EMT-1+) 繼續教育訓練 上課資訊",
+      "source": "中華緊急救護技術員協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": "2026-11-30",
+      "deadline": null,
+      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261130162741"
+    },
+    {
+      "id": "773a6b5ea4df",
+      "title": "【1151205梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊",
+      "source": "中華緊急救護技術員協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": "2026-11-30",
+      "deadline": null,
+      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261130102752"
+    },
     {
       "id": "a2814db719a3",
       "title": "115年住院醫師初階災難訓練課程(北區)【線上+實體】 社團法人台灣急診醫學會",
@@ -13,6 +43,16 @@
       "date": "2026-12-01",
       "deadline": "2026-11-13",
       "url": "https://www.sem.org.tw/Activity/A/Details/33322"
+    },
+    {
+      "id": "f8f5f26662b7",
+      "title": "看見逆境，接住兒少 台灣兒童急診醫學會、台灣兒虐防治暨兒少保護協會、長庚醫療財團法人嘉義長庚紀念醫院",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-04",
+      "deadline": "2026-12-04",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33504"
     },
     {
       "id": "b689cf828c8c",
@@ -65,6 +105,16 @@
       "url": "https://www.sem.org.tw/Activity/A/Details/33533"
     },
     {
+      "id": "0695c9fdee04",
+      "title": "外傷繼續教育課程 急重症醫療中心與急診科",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-10",
+      "deadline": "2026-12-10",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33503"
+    },
+    {
       "id": "10bb1eb52411",
       "title": "急診創傷訓練課程ETTC 高雄榮總",
       "source": "台灣急診醫學會",
@@ -73,6 +123,16 @@
       "date": "2026-12-10",
       "deadline": "2026-10-31",
       "url": "https://www.sem.org.tw/Activity/B/Details/33402"
+    },
+    {
+      "id": "8f8880db531c",
+      "title": "高級心臟救命術（ACLS) 員榮醫療社團法人員榮醫院員生院區",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-12",
+      "deadline": "2026-11-01",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33507"
     },
     {
       "id": "00774be8e9e7",
@@ -133,6 +193,26 @@
       "date": "2026-12-15",
       "deadline": "2026-12-15",
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/9d86e6f7179a4ea180d5482eb5386762"
+    },
+    {
+      "id": "92af5f98176c",
+      "title": "急診基礎超音波訓練課程 衛生福利部雙和醫院(委託臺北醫學大學興建經營)",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-18",
+      "deadline": "2026-12-18",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33530"
+    },
+    {
+      "id": "2bb1f7cd1f43",
+      "title": "AHA ACLS provider hybrid 高雄長庚急診醫學部",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-18",
+      "deadline": "2026-12-18",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33518"
     },
     {
       "id": "62570103abc2",
@@ -205,6 +285,16 @@
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28128"
     },
     {
+      "id": "f40e310127a9",
+      "title": "急診外傷訓練(ETTC) 員榮醫療社團法人員榮醫院員生院區",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-26",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/Activity/B/Details/33508"
+    },
+    {
       "id": "5bc34b89c87b",
       "title": "轉知 國健署-為配合早產兒兒童預防保健服務矯正年齡檢核機制調整，請各醫療院所及醫療資訊系統廠商配合更新系統設定，並自116年1月1日起實施",
       "source": "台灣家庭醫學醫學會",
@@ -233,16 +323,6 @@
       "date": "2027-01-04",
       "deadline": "2026-10-15",
       "url": "https://www.sem.org.tw/Activity/A/Details/33459"
-    },
-    {
-      "id": "7b160bcd3f52",
-      "title": "【TEMTA 116/01/09講座暨EMT-1繼續教育訓練，開放報名】",
-      "source": "中華緊急救護技術員協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2027-01-09",
-      "deadline": null,
-      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261126170446"
     },
     {
       "id": "ad1d5f52d7a1",
@@ -695,6 +775,16 @@
       "url": "https://www.seccm.org.tw/news/acls_course_info.asp?/780.html#here"
     },
     {
+      "id": "f1125a1357fd",
+      "title": "115年度重症醫學科專科甄試筆試成績公告",
+      "source": "台灣急救加護醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/819.html#here"
+    },
+    {
       "id": "853a11b5608b",
       "title": "【Call For Abstract】The APACCM 2026 congress November. 4-6, 2026 Manila",
       "source": "台灣急救加護醫學會",
@@ -713,16 +803,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/796.html#here"
-    },
-    {
-      "id": "69f21043738c",
-      "title": "【新聞稿】重症醫學正式列為部定專科：醫療體系專業化的新願景",
-      "source": "台灣急救加護醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/790.html#here"
     },
     {
       "id": "5976222d7829",
@@ -1245,6 +1325,16 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
     },
     {
+      "id": "0efe0fd0019c",
+      "title": "Pitavastatin 4mg+Ezetimibe10 mg臨床運用",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/9549c056bd26466aa13d2d5cae1eb7fe"
+    },
+    {
       "id": "34dac2a4928e",
       "title": "慢性腎臟病全面心腎保護_nsMRA 的最新關鍵實證",
       "source": "台灣家庭醫學醫學會",
@@ -1253,16 +1343,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/35db11e1b4e2414195c6d5a2905b3df7"
-    },
-    {
-      "id": "0075bc359844",
-      "title": "臺灣礦工醫院12月在職教育-糖尿病治療新趨勢",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/f811dc0904bd492e8c6fd55ba347896a"
     },
     {
       "id": "83eac48f6d14",
@@ -2225,16 +2305,6 @@
       "url": "https://www.hear-aed.com.tw/news/hearaed-updates/214%ef%bd%9c%e9%9a%a8%e6%a9%9f%e6%87%89%e9%9b%bb-lightning-drone-aed%ef%bc%8c%e7%8d%b2%e9%81%b82026%e7%b8%bd%e7%b5%b1%e7%9b%83%e9%bb%91%e5%ae%a2%e6%9d%be%e5%9c%8b%e5%85%a7%e6%9d%be%e5%8d%93%e8%b6%8a/"
     },
     {
-      "id": "fcd778a08898",
-      "title": "黃泰霖醫師：「對的人、對的時間、對的急救措施」",
-      "source": "臺灣愛陌生安全推廣協會",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/guardian-faces/guardian-huang-tailin/"
-    },
-    {
       "id": "38c215d8bf19",
       "title": "聽見AED 臉書動態",
       "source": "臺灣愛陌生安全推廣協會",
@@ -2243,6 +2313,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.hear-aed.com.tw/news/category/hearaed-updates/"
+    },
+    {
+      "id": "fcd778a08898",
+      "title": "黃泰霖醫師：「對的人、對的時間、對的急救措施」",
+      "source": "臺灣愛陌生安全推廣協會",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.hear-aed.com.tw/news/guardian-faces/guardian-huang-tailin/"
     },
     {
       "id": "3667f3eb5683",
@@ -3092,7 +3172,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=fdb7de893&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=f15f039e9&_ss=r"
     },
     {
       "id": "5224942b5b77",
@@ -3102,7 +3182,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=fdb7de893&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=f15f039e9&_ss=r"
     },
     {
       "id": "ca8d21614ded",
@@ -3112,7 +3192,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=fdb7de893&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=f15f039e9&_ss=r"
     },
     {
       "id": "25270ec14c56",
@@ -3413,16 +3493,6 @@
       "date": "2026-11-24",
       "deadline": null,
       "url": "https://www.sem.org.tw/News/11/Details/1685"
-    },
-    {
-      "id": "1c6bde9c7dba",
-      "title": "【1151206梯次】南區 初級救護技術員(EMT-1+) 繼續教育訓練 上課資訊",
-      "source": "中華緊急救護技術員協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2026-11-24",
-      "deadline": null,
-      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261124160546"
     },
     {
       "id": "072efc21eafd",
