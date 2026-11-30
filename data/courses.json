@@ -1,19 +1,9 @@
 {
-  "updated": "2026-11-29T19:55:19.856869+00:00",
-  "count": 371,
+  "updated": "2026-11-30T02:28:46.093723+00:00",
+  "count": 369,
   "course_count": 201,
-  "news_count": 170,
+  "news_count": 168,
   "items": [
-    {
-      "id": "85eff4d1e425",
-      "title": "2026年冬季學術討論會暨1119台灣急診日 社團法人台灣急診醫學會、中山醫學大學附設醫院急診部",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-29",
-      "deadline": "2026-11-29",
-      "url": "https://www.sem.org.tw/Activity/A/Details/33128"
-    },
     {
       "id": "a2814db719a3",
       "title": "115年住院醫師初階災難訓練課程(北區)【線上+實體】 社團法人台灣急診醫學會",
@@ -2175,6 +2165,16 @@
       "url": "https://www.ntuh.gov.tw/ntuh/News.action?q_type=-1&q_itemCode=18247"
     },
     {
+      "id": "89bb32122a52",
+      "title": "聽見AED｜12月活動時程：歲末將至，守護不打烊 】🎄🚑",
+      "source": "臺灣愛陌生安全推廣協會",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.hear-aed.com.tw/news/hearaed-updates/%e8%81%bd%e8%a6%8baed%ef%bd%9c12%e6%9c%88%e6%b4%bb%e5%8b%95%e6%99%82%e7%a8%8b%ef%bc%9a%e6%ad%b2%e6%9c%ab%e5%b0%87%e8%87%b3%ef%bc%8c%e5%ae%88%e8%ad%b7%e4%b8%8d%e6%89%93%e7%83%8a-%e3%80%91%f0%9f%8e%84/"
+    },
+    {
       "id": "80ce9c7cdf7e",
       "title": "聽見AED｜11月活動時程：初冬將至，守護加溫 】🍁🚑",
       "source": "臺灣愛陌生安全推廣協會",
@@ -2235,16 +2235,6 @@
       "url": "https://www.hear-aed.com.tw/news/guardian-faces/guardian-huang-tailin/"
     },
     {
-      "id": "3667f3eb5683",
-      "title": "張宥安：「急救不是一個人的事，是一群人的信念」",
-      "source": "臺灣愛陌生安全推廣協會",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/guardian-faces/guardian-zhang-youan/"
-    },
-    {
       "id": "38c215d8bf19",
       "title": "聽見AED 臉書動態",
       "source": "臺灣愛陌生安全推廣協會",
@@ -2253,6 +2243,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.hear-aed.com.tw/news/category/hearaed-updates/"
+    },
+    {
+      "id": "3667f3eb5683",
+      "title": "張宥安：「急救不是一個人的事，是一群人的信念」",
+      "source": "臺灣愛陌生安全推廣協會",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.hear-aed.com.tw/news/guardian-faces/guardian-zhang-youan/"
     },
     {
       "id": "db9a1fd754eb",
@@ -3092,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=80996e240&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=fdb7de893&_ss=r"
     },
     {
       "id": "5224942b5b77",
@@ -3102,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=80996e240&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=fdb7de893&_ss=r"
     },
     {
       "id": "ca8d21614ded",
@@ -3112,7 +3112,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=80996e240&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=fdb7de893&_ss=r"
     },
     {
       "id": "25270ec14c56",
@@ -3693,26 +3693,6 @@
       "date": "2026-10-31",
       "deadline": null,
       "url": "https://miasan.com/event/wafa20261031/"
-    },
-    {
-      "id": "370e3418d83a",
-      "title": "本會聲明：丙泊酚是鎮靜麻醉藥，不是失眠療程；支持衛福部從嚴把關，守護病人安全",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-10-30",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/11/Details/1675"
-    },
-    {
-      "id": "ec8bf62e3318",
-      "title": "【論文邀稿資訊】116年年會暨學術演講會邀稿，敬請全體會員踴躍投稿（投稿截止時間延至115年10月30日23:59:59截止）...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-10-30",
-      "deadline": "2026-10-30",
-      "url": "http://www.trauma.org.tw/news/index.asp?/82.html"
     }
   ]
 }
