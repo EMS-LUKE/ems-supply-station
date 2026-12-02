@@ -1,39 +1,9 @@
 {
-  "updated": "2026-12-01T05:28:55.547696+00:00",
-  "count": 361,
-  "course_count": 195,
-  "news_count": 166,
+  "updated": "2026-12-02T00:58:58.570639+00:00",
+  "count": 364,
+  "course_count": 196,
+  "news_count": 168,
   "items": [
-    {
-      "id": "a2814db719a3",
-      "title": "115年住院醫師初階災難訓練課程(北區)【線上+實體】 社團法人台灣急診醫學會",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-01",
-      "deadline": "2026-11-13",
-      "url": "https://www.sem.org.tw/Activity/A/Details/33322"
-    },
-    {
-      "id": "20f76c03a8f2",
-      "title": "【1151206梯次】北區 初級救護技術員(EMT-1+) 繼續教育訓練 上課資訊",
-      "source": "中華緊急救護技術員協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2026-12-01",
-      "deadline": null,
-      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261130162741"
-    },
-    {
-      "id": "773a6b5ea4df",
-      "title": "【1151205梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊",
-      "source": "中華緊急救護技術員協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2026-12-01",
-      "deadline": null,
-      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261130102752"
-    },
     {
       "id": "f8f5f26662b7",
       "title": "看見逆境，接住兒少 台灣兒童急診醫學會、台灣兒虐防治暨兒少保護協會、長庚醫療財團法人嘉義長庚紀念醫院",
@@ -173,6 +143,16 @@
       "date": "2026-12-15",
       "deadline": "2026-12-15",
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/9d86e6f7179a4ea180d5482eb5386762"
+    },
+    {
+      "id": "92af5f98176c",
+      "title": "急診基礎超音波訓練課程 衛生福利部雙和醫院(委託臺北醫學大學興建經營)",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-18",
+      "deadline": "2026-12-18",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33530"
     },
     {
       "id": "62570103abc2",
@@ -723,6 +703,16 @@
       "date": null,
       "deadline": null,
       "url": "http://www.trauma.org.tw/active/index.asp?/23.html"
+    },
+    {
+      "id": "0236e4bc4186",
+      "title": "115年精進外科系醫師醫療韌性訓練計畫，將於9月~12月辦理六場課程...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "http://www.trauma.org.tw/news/index.asp?/73.html"
     },
     {
       "id": "c40c7ebe3f11",
@@ -1285,6 +1275,16 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/0e00976c95ae444c976c7ad92105cee0"
     },
     {
+      "id": "5c9ba9be2536",
+      "title": "轉知 全聯會-美容醫學課程修習、訓練抵免及繼續教育時數相關規定與會議結論",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/170be04b86ee49178cb8b3b096e540ca"
+    },
+    {
       "id": "81ff364dcab5",
       "title": "115年家庭醫學科專科醫師甄審口試成績開放查榜",
       "source": "台灣家庭醫學醫學會",
@@ -1293,16 +1293,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/834da8db20b44343a80578e9972a2167"
-    },
-    {
-      "id": "fc734c3dfe71",
-      "title": "【課前通知】115年家庭醫師整合性照護計畫暨地區醫院全人全社區照護計畫訓練課程-台大醫學院(第2梯)-專業教育-11/29場次",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/625bd61dbf0e4a32a90b0a98cb188cfd"
     },
     {
       "id": "e4aa49328311",
@@ -1515,14 +1505,14 @@
       "url": "https://www.tana.org.tw/news/news_info.asp?/1097.html"
     },
     {
-      "id": "4a249f5358dd",
-      "title": "115年冬季麻醉專科護理師學術研討會",
+      "id": "97b637156841",
+      "title": "116年北區學術研討會",
       "source": "台灣麻醉專科護理學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tana.org.tw/news/learn_info.asp?/799.html"
+      "url": "https://www.tana.org.tw/news/learn_info.asp?/801.html"
     },
     {
       "id": "7f4077aab8c4",
@@ -2355,14 +2345,14 @@
       "url": "https://worldextrememedicine.com/extreme-medicine-courses/wemf-prolonged-field-care-course/"
     },
     {
-      "id": "17f164e2e04b",
-      "title": "All Extreme Medicine Courses",
+      "id": "3f73c75e61da",
+      "title": "Conference",
       "source": "World Extreme Medicine",
       "cat": "國際期刊/組織",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://worldextrememedicine.com/product-category/extreme-medicine-courses/all-courses/"
+      "url": "https://worldextrememedicine.com/world-extreme-medicine-conference/"
     },
     {
       "id": "b8d5eb07b1d3",
@@ -3035,54 +3025,54 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "ff8c1aa2d07d",
-      "title": "TrueClot Inguinal Packing Trainer (IPT)",
+      "id": "6d97b963ef23",
+      "title": "Mini Trauma Aid Kit (Mini-TAK)",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=68c4bb2f3&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=62da41be2&_ss=r"
     },
     {
-      "id": "5224942b5b77",
-      "title": "html sitemap blogs",
+      "id": "40b63028b17c",
+      "title": "TacMed™ Field Blood Transfusion Kit",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=68c4bb2f3&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=62da41be2&_ss=r"
     },
     {
-      "id": "ca8d21614ded",
-      "title": "html sitemap",
+      "id": "ad37ec9e265d",
+      "title": "Low Titer O Whole Blood Kit - LTOWB",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=68c4bb2f3&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=62da41be2&_ss=r"
     },
     {
-      "id": "25270ec14c56",
-      "title": "BloodBoxx™ Nesting Systems",
+      "id": "150baf1a6b28",
+      "title": "Low Titer O Whole Blood Administration Set - LTOWB-V",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=1&_sid=8faebff1b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=62da41be2&_ss=r"
     },
     {
-      "id": "e98a59a12ad9",
-      "title": "BloodBoxx™ EMS",
+      "id": "94c241ff3438",
+      "title": "Low Titer O Whole Blood Collection Set - LTOWB-V",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=2&_sid=4e16d862f&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=62da41be2&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3303,6 +3293,46 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005039~finally-a-use-for-balloons-extended-automated-endovascular"
+    },
+    {
+      "id": "8792af02499a",
+      "title": "【重要公告】115年11月1日繼續教育課程－護理積分申請注意事項",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-01",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/news_content.aspx?id=714"
+    },
+    {
+      "id": "20f76c03a8f2",
+      "title": "【1151206梯次】北區 初級救護技術員(EMT-1+) 繼續教育訓練 上課資訊",
+      "source": "中華緊急救護技術員協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": "2026-12-01",
+      "deadline": null,
+      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261130162741"
+    },
+    {
+      "id": "773a6b5ea4df",
+      "title": "【1151205梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊",
+      "source": "中華緊急救護技術員協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": "2026-12-01",
+      "deadline": null,
+      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261130102752"
+    },
+    {
+      "id": "353a521b3d74",
+      "title": "在HVA與風險矩陣之外：醫院災害風險評估的盲點",
+      "source": "台灣緊急應變管理協會",
+      "cat": "台灣協會",
+      "type": "news",
+      "date": "2026-12-01",
+      "deadline": null,
+      "url": "https://temataiwan.blogspot.com/2026/12/hva.html"
     },
     {
       "id": "f4e522d202de",
