@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:58:58.570639+00:00",
+  "updated": "2026-12-03T01:33:20.602256+00:00",
   "count": 364,
   "course_count": 196,
   "news_count": 168,
@@ -75,6 +75,16 @@
       "url": "https://www.sem.org.tw/Activity/B/Details/33503"
     },
     {
+      "id": "a0246da40c0f",
+      "title": "115年下半年高雄榮民總醫院內科部總查房暨臨床病理討論會 高雄榮民總醫院內科部",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-10",
+      "deadline": "2026-12-10",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33491"
+    },
+    {
       "id": "8f8880db531c",
       "title": "高級心臟救命術（ACLS) 員榮醫療社團法人員榮醫院員生院區",
       "source": "台灣急診醫學會",
@@ -143,16 +153,6 @@
       "date": "2026-12-15",
       "deadline": "2026-12-15",
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/9d86e6f7179a4ea180d5482eb5386762"
-    },
-    {
-      "id": "92af5f98176c",
-      "title": "急診基礎超音波訓練課程 衛生福利部雙和醫院(委託臺北醫學大學興建經營)",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-18",
-      "deadline": "2026-12-18",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33530"
     },
     {
       "id": "62570103abc2",
@@ -665,6 +665,16 @@
       "url": "https://www.seccm.org.tw/news/acls_course_info.asp?/780.html#here"
     },
     {
+      "id": "3f38765bd0a2",
+      "title": "《台灣高血鉀急性處置專家聯合共識》公開徵詢意見",
+      "source": "台灣急救加護醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/820.html#here"
+    },
+    {
       "id": "f1125a1357fd",
       "title": "115年度重症醫學科專科甄試筆試成績公告",
       "source": "台灣急救加護醫學會",
@@ -683,16 +693,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/811.html#here"
-    },
-    {
-      "id": "3826b68f876d",
-      "title": "【公告】部定專科「重症醫學科」相關事宜",
-      "source": "台灣急救加護醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/796.html#here"
     },
     {
       "id": "5976222d7829",
@@ -1275,24 +1275,24 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/0e00976c95ae444c976c7ad92105cee0"
     },
     {
-      "id": "5c9ba9be2536",
-      "title": "轉知 全聯會-美容醫學課程修習、訓練抵免及繼續教育時數相關規定與會議結論",
+      "id": "71120e6ddd32",
+      "title": "轉知 疾管署新聞-國內M痘Ib病毒株病例持續增加 11月新增確診19例 呼籲具不安全性行為者儘速完成接種2劑疫苗 保護自己和身邊的人",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/170be04b86ee49178cb8b3b096e540ca"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/91b08dc12d5e433fbd5efd3db5c17c4c"
     },
     {
-      "id": "81ff364dcab5",
-      "title": "115年家庭醫學科專科醫師甄審口試成績開放查榜",
+      "id": "ffd68eb6eb21",
+      "title": "轉知 疾管署訊息-疾管署響應世界愛滋日「為愛應援，勇往直前」攜手沈玉琳、變裝皇后及宇宙啦啦隊傳遞愛滋防治正確觀念//自我篩檢試劑免物流費優惠",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/834da8db20b44343a80578e9972a2167"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/3d3b15d9db2245f782ba1a462717f9cb"
     },
     {
       "id": "e4aa49328311",
@@ -2475,6 +2475,16 @@
       "url": "https://wms.org/27medatsea"
     },
     {
+      "id": "7e76c0f6abc1",
+      "title": "Wilderness EMS Medical Director Course",
+      "source": "Wilderness Medical Society",
+      "cat": "國際期刊/組織",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://wms.org/WMS/Attend/Conferences/SC27/Master_Summer_2027.aspx?7aa807e6ee61=14#7aa807e6ee61"
+    },
+    {
       "id": "a48a802d78f5",
       "title": "Events",
       "source": "Wilderness Medical Society",
@@ -2483,16 +2493,6 @@
       "date": null,
       "deadline": null,
       "url": "https://wms.org/Shared_Content/Events/Events_List.aspx"
-    },
-    {
-      "id": "2df98071b351",
-      "title": "2026 Swift Water Rescue Post-Conference",
-      "source": "Wilderness Medical Society",
-      "cat": "國際期刊/組織",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://wms.org"
     },
     {
       "id": "d7c182893afb",
@@ -3032,7 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=62da41be2&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=93f850b95&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3042,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=62da41be2&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=93f850b95&_ss=r"
     },
     {
       "id": "ad37ec9e265d",
@@ -3052,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=62da41be2&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=93f850b95&_ss=r"
     },
     {
       "id": "150baf1a6b28",
@@ -3062,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=62da41be2&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=93f850b95&_ss=r"
     },
     {
       "id": "94c241ff3438",
@@ -3072,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=62da41be2&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=93f850b95&_ss=r"
     },
     {
       "id": "715383a36e2a",
