@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:17:24.552278+00:00",
+  "updated": "2026-12-04T22:24:54.387526+00:00",
   "count": 363,
   "course_count": 196,
   "news_count": 167,
@@ -795,8 +795,8 @@
       "url": "https://forms.gle/wRpfnT6FwUaPYZ7j8"
     },
     {
-      "id": "75b24c5b342a",
-      "title": "理監事會及秘書處",
+      "id": "cae6676fce4b",
+      "title": "理監事會\u0000及秘書處",
       "source": "台灣緊急救護醫療指導醫師學會",
       "cat": "台灣學會",
       "type": "news",
@@ -2485,14 +2485,14 @@
       "url": "https://wms.org/WMS/Attend/Conferences/SC27/Master_Summer_2027.aspx?7aa807e6ee61=14#7aa807e6ee61"
     },
     {
-      "id": "a48a802d78f5",
-      "title": "Events",
+      "id": "77733420a6d2",
+      "title": "2027 WMS Summer Conference In-Person",
       "source": "Wilderness Medical Society",
       "cat": "國際期刊/組織",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://wms.org/Shared_Content/Events/Events_List.aspx"
+      "url": "https://wms.org/summer27"
     },
     {
       "id": "d7c182893afb",
@@ -3025,16 +3025,6 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "6d97b963ef23",
-      "title": "Mini Trauma Aid Kit (Mini-TAK)",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=1b27c020c&_ss=r"
-    },
-    {
       "id": "40b63028b17c",
       "title": "TacMed™ Field Blood Transfusion Kit",
       "source": "Tactical Medicine Training & Equipment",
@@ -3042,37 +3032,47 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=1b27c020c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=1&_sid=e81963b70&_ss=r"
     },
     {
-      "id": "ad37ec9e265d",
-      "title": "Low Titer O Whole Blood Kit - LTOWB",
+      "id": "25270ec14c56",
+      "title": "BloodBoxx™ Nesting Systems",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=1b27c020c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=2&_sid=e81963b70&_ss=r"
     },
     {
-      "id": "150baf1a6b28",
-      "title": "Low Titer O Whole Blood Administration Set - LTOWB-V",
+      "id": "e98a59a12ad9",
+      "title": "BloodBoxx™ EMS",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=1b27c020c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=3&_sid=e81963b70&_ss=r"
     },
     {
-      "id": "94c241ff3438",
-      "title": "Low Titer O Whole Blood Collection Set - LTOWB-V",
+      "id": "ff8c1aa2d07d",
+      "title": "TrueClot Inguinal Packing Trainer (IPT)",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=1b27c020c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=4&_sid=e81963b70&_ss=r"
+    },
+    {
+      "id": "30ceb343b022",
+      "title": "TrueClot Blood Simulant Pre-Mix",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/trueclot-blood-simulant-pre-mix?_pos=5&_sid=e81963b70&_ss=r"
     },
     {
       "id": "715383a36e2a",
