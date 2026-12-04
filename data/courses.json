@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03T01:33:20.602256+00:00",
-  "count": 364,
+  "updated": "2026-12-04T03:55:03.071895+00:00",
+  "count": 363,
   "course_count": 196,
-  "news_count": 168,
+  "news_count": 167,
   "items": [
     {
       "id": "f8f5f26662b7",
@@ -1155,6 +1155,16 @@
       "url": "https://www.medinfo.org.tw"
     },
     {
+      "id": "9a0839e960e5",
+      "title": "2026下半年醫學資訊管理師/分析師成績公告，詳附件。",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.medinfo.org.tw"
+    },
+    {
       "id": "4a34d6b45756",
       "title": "2026下半年醫學資訊管理師/分析師檢定考試題目暨答案公告",
       "source": "台灣醫學資訊學會",
@@ -1177,16 +1187,6 @@
     {
       "id": "a6f354046363",
       "title": "【代轉】誠摯邀請參加10/16(五)2026台灣健康大數據整合服務平台年會 - 推動可信任研究環境：從原則走向可落實的信任機制，歡迎踴躍報名參加！",
-      "source": "台灣醫學資訊學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.medinfo.org.tw"
-    },
-    {
-      "id": "6455c13c8abc",
-      "title": "【代轉】11月20日至22日舉辦「2026 第七屆全球生物醫學工程年會（GCBME 2026）」，歡迎參與及踴躍投稿！",
       "source": "台灣醫學資訊學會",
       "cat": "台灣學會",
       "type": "news",
@@ -1225,24 +1225,24 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
     },
     {
-      "id": "0efe0fd0019c",
-      "title": "Pitavastatin 4mg+Ezetimibe10 mg臨床運用",
+      "id": "411b343dd4e0",
+      "title": "腸道微生物組與宿主交互作用國際研討會：從微生物生態到精準治療",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/9549c056bd26466aa13d2d5cae1eb7fe"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/f76a0dd71b204f9884b948e4322d5e4f"
     },
     {
-      "id": "34dac2a4928e",
-      "title": "慢性腎臟病全面心腎保護_nsMRA 的最新關鍵實證",
+      "id": "afbb24af423d",
+      "title": "2026整合照護創新與連結國際研討會",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/35db11e1b4e2414195c6d5a2905b3df7"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/b14cb1181ffc432881f7c2ae91d0d7bf"
     },
     {
       "id": "83eac48f6d14",
@@ -1275,6 +1275,16 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/0e00976c95ae444c976c7ad92105cee0"
     },
     {
+      "id": "2f9a3ca7c332",
+      "title": "轉知 衛福部疾管署-116年度「愛滋及梅毒匿名篩檢服務拓點計畫」歡迎會員踴躍參與",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/6ddfa46f4f244326b48474abfe20d4d8"
+    },
+    {
       "id": "71120e6ddd32",
       "title": "轉知 疾管署新聞-國內M痘Ib病毒株病例持續增加 11月新增確診19例 呼籲具不安全性行為者儘速完成接種2劑疫苗 保護自己和身邊的人",
       "source": "台灣家庭醫學醫學會",
@@ -1285,14 +1295,14 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/91b08dc12d5e433fbd5efd3db5c17c4c"
     },
     {
-      "id": "ffd68eb6eb21",
-      "title": "轉知 疾管署訊息-疾管署響應世界愛滋日「為愛應援，勇往直前」攜手沈玉琳、變裝皇后及宇宙啦啦隊傳遞愛滋防治正確觀念//自我篩檢試劑免物流費優惠",
-      "source": "台灣家庭醫學醫學會",
+      "id": "aaea522b8f10",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261203.pdf",
+      "source": "臺灣燒傷暨傷口照護學會",
       "cat": "台灣學會",
-      "type": "news",
+      "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/3d3b15d9db2245f782ba1a462717f9cb"
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261203.pdf"
     },
     {
       "id": "e4aa49328311",
@@ -1333,16 +1343,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.burn.org.tw/attachments/article/308/2026_Agenda 第二屆大林慈濟醫院整形外科國際研討會_更新.png"
-    },
-    {
-      "id": "1ac718b6e065",
-      "title": "榮獲EWMA國際認證｜【課程招生】第十一屆專業傷口照護訓練課程，開放報名！",
-      "source": "臺灣燒傷暨傷口照護學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.burn.org.tw/index.php/news/25-the-project/307-ewma"
     },
     {
       "id": "c3ad57b84ebf",
@@ -3032,7 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=93f850b95&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=5efbffc64&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3042,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=93f850b95&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=5efbffc64&_ss=r"
     },
     {
       "id": "ad37ec9e265d",
@@ -3052,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=93f850b95&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=5efbffc64&_ss=r"
     },
     {
       "id": "150baf1a6b28",
@@ -3062,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=93f850b95&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=5efbffc64&_ss=r"
     },
     {
       "id": "94c241ff3438",
@@ -3072,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=93f850b95&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=5efbffc64&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3293,6 +3293,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005039~finally-a-use-for-balloons-extended-automated-endovascular"
+    },
+    {
+      "id": "ca8623db8668",
+      "title": "公告《台灣高血鉀急性處置專家聯合共識》公開徵詢意見",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1691"
     },
     {
       "id": "8792af02499a",
@@ -3623,26 +3633,6 @@
       "date": "2026-11-04",
       "deadline": null,
       "url": "https://tsn-neonatology.com/news_content.aspx?id=585"
-    },
-    {
-      "id": "101e3e341349",
-      "title": "116年度急診醫學科專科醫師甄審初審簡章公告",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-03",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/7/Details/1677"
-    },
-    {
-      "id": "429d812920ce",
-      "title": "【衛教】腸病毒71型重症風險不容忽視 呼籲滿2個月至未滿6歲幼兒及早接種疫苗",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-03",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/news_content.aspx?id=583"
     }
   ]
 }
