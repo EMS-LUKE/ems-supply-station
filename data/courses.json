@@ -1,29 +1,9 @@
 {
-  "updated": "2026-12-04T22:24:54.387526+00:00",
-  "count": 363,
-  "course_count": 196,
-  "news_count": 167,
+  "updated": "2026-12-05T05:43:52.203473+00:00",
+  "count": 361,
+  "course_count": 195,
+  "news_count": 166,
   "items": [
-    {
-      "id": "f8f5f26662b7",
-      "title": "看見逆境，接住兒少 台灣兒童急診醫學會、台灣兒虐防治暨兒少保護協會、長庚醫療財團法人嘉義長庚紀念醫院",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-04",
-      "deadline": "2026-12-04",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33504"
-    },
-    {
-      "id": "b689cf828c8c",
-      "title": "新生兒高級急救救命術(NRP)訓練課程 時",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-05",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28408"
-    },
     {
       "id": "5624900757fb",
       "title": "2026/12/05-12/08 WAFA野外進階急救訓練(北部場)",
@@ -795,8 +775,8 @@
       "url": "https://forms.gle/wRpfnT6FwUaPYZ7j8"
     },
     {
-      "id": "cae6676fce4b",
-      "title": "理監事會\u0000及秘書處",
+      "id": "75b24c5b342a",
+      "title": "理監事會及秘書處",
       "source": "台灣緊急救護醫療指導醫師學會",
       "cat": "台灣學會",
       "type": "news",
@@ -3025,6 +3005,16 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
+      "id": "6d97b963ef23",
+      "title": "Mini Trauma Aid Kit (Mini-TAK)",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=8c236e5c1&_ss=r"
+    },
+    {
       "id": "40b63028b17c",
       "title": "TacMed™ Field Blood Transfusion Kit",
       "source": "Tactical Medicine Training & Equipment",
@@ -3032,47 +3022,37 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=1&_sid=e81963b70&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=8c236e5c1&_ss=r"
     },
     {
-      "id": "25270ec14c56",
-      "title": "BloodBoxx™ Nesting Systems",
+      "id": "ad37ec9e265d",
+      "title": "Low Titer O Whole Blood Kit - LTOWB",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=2&_sid=e81963b70&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=8c236e5c1&_ss=r"
     },
     {
-      "id": "e98a59a12ad9",
-      "title": "BloodBoxx™ EMS",
+      "id": "150baf1a6b28",
+      "title": "Low Titer O Whole Blood Administration Set - LTOWB-V",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=3&_sid=e81963b70&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=8c236e5c1&_ss=r"
     },
     {
-      "id": "ff8c1aa2d07d",
-      "title": "TrueClot Inguinal Packing Trainer (IPT)",
+      "id": "94c241ff3438",
+      "title": "Low Titer O Whole Blood Collection Set - LTOWB-V",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=4&_sid=e81963b70&_ss=r"
-    },
-    {
-      "id": "30ceb343b022",
-      "title": "TrueClot Blood Simulant Pre-Mix",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-blood-simulant-pre-mix?_pos=5&_sid=e81963b70&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=8c236e5c1&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3293,6 +3273,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005039~finally-a-use-for-balloons-extended-automated-endovascular"
+    },
+    {
+      "id": "f8f5f26662b7",
+      "title": "看見逆境，接住兒少 台灣兒童急診醫學會、台灣兒虐防治暨兒少保護協會、長庚醫療財團法人嘉義長庚紀念醫院",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-04",
+      "deadline": "2026-12-04",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33504"
     },
     {
       "id": "ca8623db8668",
@@ -3623,16 +3613,6 @@
       "date": "2026-11-05",
       "deadline": null,
       "url": "https://www.sem.org.tw/News/11/Details/1681"
-    },
-    {
-      "id": "093deab130c9",
-      "title": "【公告】第三十三屆新生兒科專科醫師考試甄審通過名單",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-04",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/news_content.aspx?id=585"
     }
   ]
 }
