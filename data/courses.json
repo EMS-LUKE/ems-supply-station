@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:23:43.879920+00:00",
+  "updated": "2026-12-06T15:07:04.267604+00:00",
   "count": 361,
   "course_count": 196,
   "news_count": 165,
@@ -785,8 +785,8 @@
       "url": "https://forms.gle/wRpfnT6FwUaPYZ7j8"
     },
     {
-      "id": "cae6676fce4b",
-      "title": "理監事會\u0000及秘書處",
+      "id": "75b24c5b342a",
+      "title": "理監事會及秘書處",
       "source": "台灣緊急救護醫療指導醫師學會",
       "cat": "台灣學會",
       "type": "news",
@@ -1215,24 +1215,24 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
     },
     {
-      "id": "afbb24af423d",
-      "title": "2026整合照護創新與連結國際研討會",
+      "id": "d380bce17a3e",
+      "title": "婦科微創手術的演進與展望",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/b14cb1181ffc432881f7c2ae91d0d7bf"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/a2bc19b50854438b87c5f66c35c8d003"
     },
     {
-      "id": "0fb80d01a591",
-      "title": "第45屆台灣微整形美容醫學會研討會",
+      "id": "1c2d41a091c2",
+      "title": "【精準控壓・整合照護:從血壓達標到全人健康】 Precision Blood Pressure Control, Integrated Care: From Blood Pressure Targets to Whole-Person Health 實體活動",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/20139bd5d8b64c83b3d2ea2135f11e33"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/4b35b4e117f74287ac32a4b7a7cc1f40"
     },
     {
       "id": "83eac48f6d14",
@@ -3022,7 +3022,17 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=44376afcb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=b71fe83ea&_ss=r"
+    },
+    {
+      "id": "b19e6d367f80",
+      "title": "Saline Lock Kit",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=b71fe83ea&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3032,37 +3042,27 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=44376afcb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=b71fe83ea&_ss=r"
     },
     {
-      "id": "ad37ec9e265d",
-      "title": "Low Titer O Whole Blood Kit - LTOWB",
+      "id": "d2c82641e992",
+      "title": "Medic Trauma Sheet Bag",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=44376afcb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=b71fe83ea&_ss=r"
     },
     {
-      "id": "150baf1a6b28",
-      "title": "Low Titer O Whole Blood Administration Set - LTOWB-V",
+      "id": "fa326e4ad970",
+      "title": "Trauma Kit NOW! Medium Trauma Pouch – Empty",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=44376afcb&_ss=r"
-    },
-    {
-      "id": "94c241ff3438",
-      "title": "Low Titer O Whole Blood Collection Set - LTOWB-V",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=44376afcb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=b71fe83ea&_ss=r"
     },
     {
       "id": "715383a36e2a",
