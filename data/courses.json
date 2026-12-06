@@ -1,39 +1,9 @@
 {
-  "updated": "2026-12-05T23:48:51.939563+00:00",
+  "updated": "2026-12-06T05:23:43.879920+00:00",
   "count": 361,
-  "course_count": 195,
-  "news_count": 166,
+  "course_count": 196,
+  "news_count": 165,
   "items": [
-    {
-      "id": "5624900757fb",
-      "title": "2026/12/05-12/08 WAFA野外進階急救訓練(北部場)",
-      "source": "米亞桑戶外中心",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": "2026-12-05",
-      "deadline": null,
-      "url": "https://miasan.com/event/wafa20261205/"
-    },
-    {
-      "id": "eb8b35146c38",
-      "title": "115年會暨學術研討會",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-06",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28402"
-    },
-    {
-      "id": "a7e9b7c48a09",
-      "title": "新生兒高級救命術(NRP)訓練課程",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-06",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28426"
-    },
     {
       "id": "7ea067dd1126",
       "title": "115年災難應變與醫療聯合討論會(台大場) 社團法人台灣急診醫學會",
@@ -125,6 +95,16 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/ae0ab64e70c74bbfbff8e629ce90fc70"
     },
     {
+      "id": "a7e9b7c48a09",
+      "title": "新生兒高級救命術(NRP)訓練課程",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-13",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28419"
+    },
+    {
       "id": "c14a6aad8e30",
       "title": "2027年WONCA亞太區域會議將於2027年4月22-25日於香港舉行！投稿延長至115/12/15止",
       "source": "台灣家庭醫學醫學會",
@@ -135,6 +115,16 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/9d86e6f7179a4ea180d5482eb5386762"
     },
     {
+      "id": "2bb1f7cd1f43",
+      "title": "AHA ACLS provider hybrid 高雄長庚急診醫學部",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-18",
+      "deadline": "2026-12-18",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33518"
+    },
+    {
       "id": "62570103abc2",
       "title": "JCMIT 2026 國際醫學資訊聯合研討會",
       "source": "台灣醫學資訊學會",
@@ -143,6 +133,26 @@
       "date": "2026-12-19",
       "deadline": null,
       "url": "https://jcmit2026.medinfo.org.tw/"
+    },
+    {
+      "id": "c75ab53df448",
+      "title": "雲嘉區聯合病例討論會",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-19",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28144"
+    },
+    {
+      "id": "4a927816cc75",
+      "title": "南區聯合病例討論會",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-19",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28138"
     },
     {
       "id": "6065c8e147d7",
@@ -1205,16 +1215,6 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
     },
     {
-      "id": "411b343dd4e0",
-      "title": "腸道微生物組與宿主交互作用國際研討會：從微生物生態到精準治療",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/f76a0dd71b204f9884b948e4322d5e4f"
-    },
-    {
       "id": "afbb24af423d",
       "title": "2026整合照護創新與連結國際研討會",
       "source": "台灣家庭醫學醫學會",
@@ -1223,6 +1223,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/b14cb1181ffc432881f7c2ae91d0d7bf"
+    },
+    {
+      "id": "0fb80d01a591",
+      "title": "第45屆台灣微整形美容醫學會研討會",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/20139bd5d8b64c83b3d2ea2135f11e33"
     },
     {
       "id": "83eac48f6d14",
@@ -3012,7 +3022,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=e424eec59&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=44376afcb&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3022,7 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=e424eec59&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=44376afcb&_ss=r"
     },
     {
       "id": "ad37ec9e265d",
@@ -3032,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=e424eec59&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=44376afcb&_ss=r"
     },
     {
       "id": "150baf1a6b28",
@@ -3042,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=e424eec59&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=44376afcb&_ss=r"
     },
     {
       "id": "94c241ff3438",
@@ -3052,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=e424eec59&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=44376afcb&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3275,14 +3285,14 @@
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005039~finally-a-use-for-balloons-extended-automated-endovascular"
     },
     {
-      "id": "f8f5f26662b7",
-      "title": "看見逆境，接住兒少 台灣兒童急診醫學會、台灣兒虐防治暨兒少保護協會、長庚醫療財團法人嘉義長庚紀念醫院",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
+      "id": "5624900757fb",
+      "title": "2026/12/05-12/08 WAFA野外進階急救訓練(北部場)",
+      "source": "米亞桑戶外中心",
+      "cat": "台灣急救社群",
       "type": "course",
-      "date": "2026-12-04",
-      "deadline": "2026-12-04",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33504"
+      "date": "2026-12-05",
+      "deadline": null,
+      "url": "https://miasan.com/event/wafa20261205/"
     },
     {
       "id": "ca8623db8668",
@@ -3603,16 +3613,6 @@
       "date": "2026-11-07",
       "deadline": null,
       "url": "https://miasan.com/event/wals20261107/"
-    },
-    {
-      "id": "637ae7c92aa5",
-      "title": "115年度急診醫學專科醫師執業狀況調查報告",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-05",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/11/Details/1681"
     }
   ]
 }
