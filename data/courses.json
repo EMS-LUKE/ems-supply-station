@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:07:04.267604+00:00",
+  "updated": "2026-12-06T22:26:00.373309+00:00",
   "count": 361,
   "course_count": 196,
   "news_count": 165,
@@ -1235,16 +1235,6 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/4b35b4e117f74287ac32a4b7a7cc1f40"
     },
     {
-      "id": "83eac48f6d14",
-      "title": "【課前通知】115年家庭醫師整合性照護計畫暨地區醫院全人全社區照護計畫訓練課程-台大醫學院(第2梯)-行政管理-12/06場次",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/da0c52e65fbc44c38b6c64ffbb026a1a"
-    },
-    {
       "id": "503b75c6137c",
       "title": "【重要公告】影音專區/雲端學習平台暫停服務通知",
       "source": "台灣家庭醫學醫學會",
@@ -1283,6 +1273,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/91b08dc12d5e433fbd5efd3db5c17c4c"
+    },
+    {
+      "id": "ffd68eb6eb21",
+      "title": "轉知 疾管署訊息-疾管署響應世界愛滋日「為愛應援，勇往直前」攜手沈玉琳、變裝皇后及宇宙啦啦隊傳遞愛滋防治正確觀念//自我篩檢試劑免物流費優惠",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/3d3b15d9db2245f782ba1a462717f9cb"
     },
     {
       "id": "aaea522b8f10",
@@ -3015,6 +3015,16 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
+      "id": "a27c87f97314",
+      "title": "Individual Patrol Officer Kit (IPOK)",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=eb0cb4f42&_ss=r"
+    },
+    {
       "id": "6d97b963ef23",
       "title": "Mini Trauma Aid Kit (Mini-TAK)",
       "source": "Tactical Medicine Training & Equipment",
@@ -3022,7 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=b71fe83ea&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=eb0cb4f42&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3032,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=b71fe83ea&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=eb0cb4f42&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3042,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=b71fe83ea&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=eb0cb4f42&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3052,17 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=b71fe83ea&_ss=r"
-    },
-    {
-      "id": "fa326e4ad970",
-      "title": "Trauma Kit NOW! Medium Trauma Pouch – Empty",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=b71fe83ea&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=eb0cb4f42&_ss=r"
     },
     {
       "id": "715383a36e2a",
