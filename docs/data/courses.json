@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07T05:48:20.157602+00:00",
-  "count": 364,
-  "course_count": 199,
-  "news_count": 165,
+  "updated": "2026-12-07T18:12:46.985946+00:00",
+  "count": 361,
+  "course_count": 197,
+  "news_count": 164,
   "items": [
     {
       "id": "7ea067dd1126",
@@ -735,16 +735,6 @@
       "url": "http://www.trauma.org.tw/news/index.asp?/73.html"
     },
     {
-      "id": "c40c7ebe3f11",
-      "title": "【ATLS課表公告】115年第16梯次ATLS再認證課程（台北馬偕紀念醫院）...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "http://www.trauma.org.tw/news/index.asp?/96.html"
-    },
-    {
       "id": "756917ce00ef",
       "title": "【ATLS報名】116年度「再認證」課程報名資訊（含報名表）...",
       "source": "台灣外傷醫學會",
@@ -1245,16 +1235,6 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
     },
     {
-      "id": "d380bce17a3e",
-      "title": "婦科微創手術的演進與展望",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/a2bc19b50854438b87c5f66c35c8d003"
-    },
-    {
       "id": "63f015607b16",
       "title": "115年度基層醫療抗生素管理及感染管制教育訓練－中區",
       "source": "台灣家庭醫學醫學會",
@@ -1263,6 +1243,26 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/e440490b7e0f468da0e14f028621b486"
+    },
+    {
+      "id": "1c2d41a091c2",
+      "title": "【精準控壓・整合照護:從血壓達標到全人健康】 Precision Blood Pressure Control, Integrated Care: From Blood Pressure Targets to Whole-Person Health 實體活動",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/4b35b4e117f74287ac32a4b7a7cc1f40"
+    },
+    {
+      "id": "66c5583e6cfa",
+      "title": "大家一起來推薦家醫績優選拔",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/bca84f8f83a7488fafd9cc785fa22d4d"
     },
     {
       "id": "503b75c6137c",
@@ -1285,6 +1285,16 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/0e00976c95ae444c976c7ad92105cee0"
     },
     {
+      "id": "064e5d583200",
+      "title": "轉知 國健署-其製作之子宮頸癌篩檢宣導海報及影片，歡迎會員運用於相關衛教宣導",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/e925097a0a014357b02746acdc518b0c"
+    },
+    {
       "id": "2f9a3ca7c332",
       "title": "轉知 衛福部疾管署-116年度「愛滋及梅毒匿名篩檢服務拓點計畫」歡迎會員踴躍參與",
       "source": "台灣家庭醫學醫學會",
@@ -1295,34 +1305,14 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/6ddfa46f4f244326b48474abfe20d4d8"
     },
     {
-      "id": "71120e6ddd32",
-      "title": "轉知 疾管署新聞-國內M痘Ib病毒株病例持續增加 11月新增確診19例 呼籲具不安全性行為者儘速完成接種2劑疫苗 保護自己和身邊的人",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/91b08dc12d5e433fbd5efd3db5c17c4c"
-    },
-    {
-      "id": "ffd68eb6eb21",
-      "title": "轉知 疾管署訊息-疾管署響應世界愛滋日「為愛應援，勇往直前」攜手沈玉琳、變裝皇后及宇宙啦啦隊傳遞愛滋防治正確觀念//自我篩檢試劑免物流費優惠",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/3d3b15d9db2245f782ba1a462717f9cb"
-    },
-    {
-      "id": "aaea522b8f10",
-      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261203.pdf",
+      "id": "bd588bd49cc7",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf",
       "source": "臺灣燒傷暨傷口照護學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261203.pdf"
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf"
     },
     {
       "id": "e4aa49328311",
@@ -1355,14 +1345,14 @@
       "url": "https://www.burn.org.tw/index.php/news/25-the-project/306-2026woundexpert-icw-"
     },
     {
-      "id": "540bf270fed2",
-      "title": "2026_Agenda 第二屆大林慈濟醫院整形外科國際研討會_更新.png",
+      "id": "aaea522b8f10",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261203.pdf",
       "source": "臺灣燒傷暨傷口照護學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.burn.org.tw/attachments/article/308/2026_Agenda 第二屆大林慈濟醫院整形外科國際研討會_更新.png"
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261203.pdf"
     },
     {
       "id": "c3ad57b84ebf",
@@ -2185,26 +2175,6 @@
       "url": "https://www.hear-aed.com.tw/news/event-news/emsweek-2026-four-events/"
     },
     {
-      "id": "89bb32122a52",
-      "title": "聽見AED｜12月活動時程：歲末將至，守護不打烊 】🎄🚑",
-      "source": "臺灣愛陌生安全推廣協會",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/hearaed-updates/%e8%81%bd%e8%a6%8baed%ef%bd%9c12%e6%9c%88%e6%b4%bb%e5%8b%95%e6%99%82%e7%a8%8b%ef%bc%9a%e6%ad%b2%e6%9c%ab%e5%b0%87%e8%87%b3%ef%bc%8c%e5%ae%88%e8%ad%b7%e4%b8%8d%e6%89%93%e7%83%8a-%e3%80%91%f0%9f%8e%84/"
-    },
-    {
-      "id": "b2b1efb0088b",
-      "title": "裝了 AED，不代表救得到人｜四篇台灣研究站上 EMS Asia，拿下兩座獎",
-      "source": "臺灣愛陌生安全推廣協會",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/emson-advocacy/ems-asia-2026-four-studies/"
-    },
-    {
       "id": "38c215d8bf19",
       "title": "聽見AED 臉書動態",
       "source": "臺灣愛陌生安全推廣協會",
@@ -2215,14 +2185,14 @@
       "url": "https://www.hear-aed.com.tw/news/category/hearaed-updates/"
     },
     {
-      "id": "ad9a66f2a374",
-      "title": "214｜隨機應電 Lightning Drone AED，獲選2026總統盃黑客松國內松卓越團隊！",
+      "id": "b2b1efb0088b",
+      "title": "裝了 AED，不代表救得到人｜四篇台灣研究站上 EMS Asia，拿下兩座獎",
       "source": "臺灣愛陌生安全推廣協會",
       "cat": "台灣急救社群",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/hearaed-updates/214%ef%bd%9c%e9%9a%a8%e6%a9%9f%e6%87%89%e9%9b%bb-lightning-drone-aed%ef%bc%8c%e7%8d%b2%e9%81%b82026%e7%b8%bd%e7%b5%b1%e7%9b%83%e9%bb%91%e5%ae%a2%e6%9d%be%e5%9c%8b%e5%85%a7%e6%9d%be%e5%8d%93%e8%b6%8a/"
+      "url": "https://www.hear-aed.com.tw/news/emson-advocacy/ems-asia-2026-four-studies/"
     },
     {
       "id": "c302a6b91021",
@@ -3052,7 +3022,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=e28cccb75&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=217642081&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3062,7 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=e28cccb75&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=217642081&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3072,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=e28cccb75&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=217642081&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3082,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=e28cccb75&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=217642081&_ss=r"
     },
     {
       "id": "fa326e4ad970",
@@ -3092,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=e28cccb75&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=217642081&_ss=r"
     },
     {
       "id": "715383a36e2a",
