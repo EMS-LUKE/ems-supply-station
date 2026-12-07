@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T22:26:00.373309+00:00",
-  "count": 361,
-  "course_count": 196,
+  "updated": "2026-12-07T05:48:20.157602+00:00",
+  "count": 364,
+  "course_count": 199,
   "news_count": 165,
   "items": [
     {
@@ -195,6 +195,16 @@
       "url": "https://www.sem.org.tw/Activity/A/Details/33459"
     },
     {
+      "id": "a3305bad8ba4",
+      "title": "116年新⽣兒⾼級救命術(NRP)訓練課程",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-01-09",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28431"
+    },
+    {
       "id": "ad1d5f52d7a1",
       "title": "2027/01/09-01/11 WFR野外第一線反應人員-複訓",
       "source": "米亞桑戶外中心",
@@ -215,6 +225,16 @@
       "url": "https://www.formosa-adventure.com/product_description.php?PNo=127"
     },
     {
+      "id": "f8c83ce4b756",
+      "title": "新生兒高級救命術(NRP Provider)訓練課程",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-01-10",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28432"
+    },
+    {
       "id": "cf5d4a9b3e2b",
       "title": "NRP新生兒高級救命術認證課程",
       "source": "台灣新生兒科醫學會",
@@ -222,7 +242,7 @@
       "type": "course",
       "date": "2027-01-17",
       "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28382"
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28429"
     },
     {
       "id": "a613d2e06684",
@@ -233,6 +253,16 @@
       "date": "2027-01-20",
       "deadline": "2026-12-24",
       "url": "https://www.sem.org.tw/Activity/A/Details/33527"
+    },
+    {
+      "id": "214c59cf5b62",
+      "title": "新生兒高級急救術(NRP)訓練課程",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-01-21",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28438"
     },
     {
       "id": "43b85e1f18d5",
@@ -1225,14 +1255,14 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/a2bc19b50854438b87c5f66c35c8d003"
     },
     {
-      "id": "1c2d41a091c2",
-      "title": "【精準控壓・整合照護:從血壓達標到全人健康】 Precision Blood Pressure Control, Integrated Care: From Blood Pressure Targets to Whole-Person Health 實體活動",
+      "id": "63f015607b16",
+      "title": "115年度基層醫療抗生素管理及感染管制教育訓練－中區",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/4b35b4e117f74287ac32a4b7a7cc1f40"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/e440490b7e0f468da0e14f028621b486"
     },
     {
       "id": "503b75c6137c",
@@ -1485,16 +1515,6 @@
       "url": "https://www.tana.org.tw/news/news_info.asp?/1099.html"
     },
     {
-      "id": "c0ae0ce79635",
-      "title": "11/8 冬季研討會報到須知與時間提醒",
-      "source": "台灣麻醉專科護理學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tana.org.tw/news/news_info.asp?/1097.html"
-    },
-    {
       "id": "97b637156841",
       "title": "116年北區學術研討會",
       "source": "台灣麻醉專科護理學會",
@@ -1505,6 +1525,16 @@
       "url": "https://www.tana.org.tw/news/learn_info.asp?/801.html"
     },
     {
+      "id": "4a249f5358dd",
+      "title": "115年冬季麻醉專科護理師學術研討會",
+      "source": "台灣麻醉專科護理學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tana.org.tw/news/learn_info.asp?/799.html"
+    },
+    {
       "id": "7f4077aab8c4",
       "title": "國際麻醉護士協會IFNA標準規範",
       "source": "台灣麻醉專科護理學會",
@@ -1513,6 +1543,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/files/reg/IFNA.pdf"
+    },
+    {
+      "id": "346c4d8d2e82",
+      "title": "麻醉專科護理師證書更新（換證）作業~~~非常重要",
+      "source": "台灣麻醉專科護理學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tana.org.tw/news/news_info.asp?/1102.html"
     },
     {
       "id": "10f1f343f668",
@@ -1543,16 +1583,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/news_info.asp?/1095.html"
-    },
-    {
-      "id": "5a11f655bacc",
-      "title": "115上半年度進階相關報告及證書發送公告",
-      "source": "台灣麻醉專科護理學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tana.org.tw/news/news_info.asp?/1094.html"
     },
     {
       "id": "a4e86635097c",
@@ -3015,16 +3045,6 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "a27c87f97314",
-      "title": "Individual Patrol Officer Kit (IPOK)",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=eb0cb4f42&_ss=r"
-    },
-    {
       "id": "6d97b963ef23",
       "title": "Mini Trauma Aid Kit (Mini-TAK)",
       "source": "Tactical Medicine Training & Equipment",
@@ -3032,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=eb0cb4f42&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=e28cccb75&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3042,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=eb0cb4f42&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=e28cccb75&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3052,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=eb0cb4f42&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=e28cccb75&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3062,7 +3082,17 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=eb0cb4f42&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=e28cccb75&_ss=r"
+    },
+    {
+      "id": "fa326e4ad970",
+      "title": "Trauma Kit NOW! Medium Trauma Pouch – Empty",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=e28cccb75&_ss=r"
     },
     {
       "id": "715383a36e2a",
