@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T18:12:46.985946+00:00",
-  "count": 361,
-  "course_count": 197,
+  "updated": "2026-12-08T07:04:23.131558+00:00",
+  "count": 359,
+  "course_count": 195,
   "news_count": 164,
   "items": [
     {
@@ -145,14 +145,14 @@
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28144"
     },
     {
-      "id": "4a927816cc75",
-      "title": "南區聯合病例討論會",
+      "id": "3fefc21a4b01",
+      "title": "兒童人工智慧暨精準醫療學會冬季學術研討會",
       "source": "台灣新生兒科醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": "2026-12-19",
       "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28138"
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28430"
     },
     {
       "id": "6065c8e147d7",
@@ -205,6 +205,16 @@
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28431"
     },
     {
+      "id": "9e64beaa155a",
+      "title": "高級小兒救命術PALS +APLS Provider Course課程",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-01-09",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28437"
+    },
+    {
       "id": "ad1d5f52d7a1",
       "title": "2027/01/09-01/11 WFR野外第一線反應人員-複訓",
       "source": "米亞桑戶外中心",
@@ -243,6 +253,16 @@
       "date": "2027-01-17",
       "deadline": null,
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28429"
+    },
+    {
+      "id": "d40f33fdf67e",
+      "title": "嬰幼兒唇顎裂照護",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-01-19",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28433"
     },
     {
       "id": "a613d2e06684",
@@ -3022,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=217642081&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=8832cb8f7&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3032,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=217642081&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=8832cb8f7&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3042,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=217642081&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=8832cb8f7&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3052,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=217642081&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=8832cb8f7&_ss=r"
     },
     {
       "id": "fa326e4ad970",
@@ -3062,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=217642081&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=8832cb8f7&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3573,46 +3593,6 @@
       "date": "2026-11-08",
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/e6fee194c5f14a8b94262b6d5ce0ead8"
-    },
-    {
-      "id": "b35a8a34e2c3",
-      "title": "2026外傷教育課程-東部地區(Ⅰ)...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-07",
-      "deadline": "2026-10-27",
-      "url": "http://www.trauma.org.tw/active/index.asp?/30.html"
-    },
-    {
-      "id": "610ba8878908",
-      "title": "2026/11/07-11/11 野外高級救命術",
-      "source": "台灣醫療救護學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-07",
-      "deadline": null,
-      "url": "https://miasan.com/event/wals20261107/?fbclid=IwY2xjawRuixxleHRuA2FlbQIxMABicmlkETFHbDJMVTZ0ZEF5aFFXR1N3c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHiNf2LUzOJweFDHmBDgvG9ogJyNIuWYsykxsKNd1nvYrgTGqQl1ZVN8WtHWO_aem_vHJ8ecQX3dwiLOp4TEq-jA&brid=YWdncwH-PTH6wTwISkL3dltxbfuo"
-    },
-    {
-      "id": "43db27d2a405",
-      "title": "上課通知-115.11.7 T2D Forward 糖進羅浮 台南區",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-07",
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/8b4e11e99d554edea1f0f1a47d5a2707"
-    },
-    {
-      "id": "3c7bfd35facc",
-      "title": "2026/11/07-11/11 野外高級救命術 Wilderness Advanced Life Support – WALS",
-      "source": "米亞桑戶外中心",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": "2026-11-07",
-      "deadline": null,
-      "url": "https://miasan.com/event/wals20261107/"
     }
   ]
 }
