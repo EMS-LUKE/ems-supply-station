@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T07:04:23.131558+00:00",
-  "count": 359,
-  "course_count": 195,
+  "updated": "2026-12-08T21:11:02.300637+00:00",
+  "count": 360,
+  "course_count": 196,
   "news_count": 164,
   "items": [
     {
@@ -1305,6 +1305,16 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/0e00976c95ae444c976c7ad92105cee0"
     },
     {
+      "id": "2c31c32c3fc2",
+      "title": "歡迎報名參加116年「戒菸服務教育訓練課程」",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/1566e1e7c0074ce49a1263c49f041d2d"
+    },
+    {
       "id": "064e5d583200",
       "title": "轉知 國健署-其製作之子宮頸癌篩檢宣導海報及影片，歡迎會員運用於相關衛教宣導",
       "source": "台灣家庭醫學醫學會",
@@ -1313,16 +1323,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/e925097a0a014357b02746acdc518b0c"
-    },
-    {
-      "id": "2f9a3ca7c332",
-      "title": "轉知 衛福部疾管署-116年度「愛滋及梅毒匿名篩檢服務拓點計畫」歡迎會員踴躍參與",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/6ddfa46f4f244326b48474abfe20d4d8"
     },
     {
       "id": "bd588bd49cc7",
@@ -3035,6 +3035,16 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
+      "id": "a27c87f97314",
+      "title": "Individual Patrol Officer Kit (IPOK)",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=e2b343c15&_ss=r"
+    },
+    {
       "id": "6d97b963ef23",
       "title": "Mini Trauma Aid Kit (Mini-TAK)",
       "source": "Tactical Medicine Training & Equipment",
@@ -3042,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=8832cb8f7&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=e2b343c15&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3052,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=8832cb8f7&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=e2b343c15&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3062,27 +3072,17 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=8832cb8f7&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=e2b343c15&_ss=r"
     },
     {
-      "id": "d2c82641e992",
-      "title": "Medic Trauma Sheet Bag",
+      "id": "4d680f23a2b4",
+      "title": "TacMed™ Pocket Medical",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=8832cb8f7&_ss=r"
-    },
-    {
-      "id": "fa326e4ad970",
-      "title": "Trauma Kit NOW! Medium Trauma Pouch – Empty",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=8832cb8f7&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=e2b343c15&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3313,6 +3313,16 @@
       "date": "2026-12-05",
       "deadline": null,
       "url": "https://miasan.com/event/wafa20261205/"
+    },
+    {
+      "id": "d3d7c492f977",
+      "title": "健康線上影音課程-115/12/04 動得好，長更高！青少年運動傷害與過度使用防護指南",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1085"
     },
     {
       "id": "ca8623db8668",
