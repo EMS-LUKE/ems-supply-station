@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-08T21:11:02.300637+00:00",
-  "count": 360,
-  "course_count": 196,
+  "updated": "2026-12-09T09:06:05.385701+00:00",
+  "count": 359,
+  "course_count": 195,
   "news_count": 164,
   "items": [
     {
-      "id": "7ea067dd1126",
-      "title": "115年災難應變與醫療聯合討論會(台大場) 社團法人台灣急診醫學會",
+      "id": "9c9178b84474",
+      "title": "116年臨床毒藥物專科醫師訓練計畫招生公告",
       "source": "台灣急診醫學會",
       "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-08",
-      "deadline": "2026-12-08",
-      "url": "https://www.sem.org.tw/Activity/A/Details/33533"
+      "type": "news",
+      "date": "2026-12-09",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1695"
     },
     {
       "id": "0695c9fdee04",
@@ -163,6 +163,16 @@
       "date": "2026-12-19",
       "deadline": null,
       "url": "https://forms.gle/2baLpvQBMTdRJLdf6"
+    },
+    {
+      "id": "f40e310127a9",
+      "title": "急診外傷訓練(ETTC) 員榮醫療社團法人員榮醫院員生院區",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-26",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/Activity/B/Details/33508"
     },
     {
       "id": "5bc34b89c87b",
@@ -3042,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=e2b343c15&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=4f29b9e45&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3052,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=e2b343c15&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=4f29b9e45&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3062,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=e2b343c15&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=4f29b9e45&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3072,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=e2b343c15&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=4f29b9e45&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3082,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=e2b343c15&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=4f29b9e45&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3255,54 +3265,54 @@
       "url": "https://emj.bmj.com/content/43/Suppl_3"
     },
     {
-      "id": "e998f89e7303",
-      "title": "Association between the fresh frozen plasma-to-red blood cell ratio and mortality in pediatric severe trauma",
+      "id": "a9fa21e4e2bc",
+      "title": "Geriatric trauma care: What you need to know",
       "source": "JTACS",
       "cat": "國際期刊/組織",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005095~association-between-the-fresh-frozen-plasma-to-red-blood"
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005135~geriatric-trauma-care-what-you-need-to-know"
     },
     {
-      "id": "465b44991e26",
-      "title": "Blunt cerebrovascular injury after ground-level falls: Yield of CT angiography and relevance of the expanded Denver criteria",
+      "id": "85776a5d499b",
+      "title": "Complications of angioembolization in trauma: What you need to know",
       "source": "JTACS",
       "cat": "國際期刊/組織",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005087~blunt-cerebrovascular-injury-after-ground-level-falls-yield"
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005145~complications-of-angioembolization-in-trauma-what-you-need"
     },
     {
-      "id": "3d5daf05e9bb",
-      "title": "Iodine-based spectral CT can quantify transient kidney injury in hemorrhagic shock: Results from a translational large-animal model",
+      "id": "127c86dffe5c",
+      "title": "Health care costs after operative versus nonoperative appendicitis management utilizing an administrative claims database",
       "source": "JTACS",
       "cat": "國際期刊/組織",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005080~iodine-based-spectral-ct-can-quantify-transient-kidney"
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005082~health-care-costs-after-operative-versus-nonoperative"
     },
     {
-      "id": "b50250388754",
-      "title": "Risk factors associated with significant posttraumatic brain hemorrhage as per the QueBIC categories: A retrospective multicenter study",
+      "id": "62683cfe9b0c",
+      "title": "Impact of utilization of temporary vascular shunts on outcomes in traumatic peripheral artery repairs: An 11-year review of the PROOVIT registry",
       "source": "JTACS",
       "cat": "國際期刊/組織",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005090~risk-factors-associated-with-significant-posttraumatic-brain"
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005116~impact-of-utilization-of-temporary-vascular-shunts-on"
     },
     {
-      "id": "ea70b9fb7b37",
-      "title": "Finally, a use for balloons: Extended automated endovascular support enhances closed-loop resuscitation in a porcine model of shock",
+      "id": "bd7b86482235",
+      "title": "Trends in length-of-stay per total body surface area burn in pediatric patients: A report from the pediatric injury and quality improvement collaborative",
       "source": "JTACS",
       "cat": "國際期刊/組織",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005039~finally-a-use-for-balloons-extended-automated-endovascular"
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
     },
     {
       "id": "5624900757fb",
@@ -3583,26 +3593,6 @@
       "date": "2026-11-09",
       "deadline": null,
       "url": "https://temataiwan.blogspot.com/2026/11/blog-post.html"
-    },
-    {
-      "id": "b57afeceb8c7",
-      "title": "上課通知-115.11.8(日)家醫工作坊－高雄場",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-08",
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/40a545dd1d2844378235748be70bd24a"
-    },
-    {
-      "id": "0eaf0ada9458",
-      "title": "上課通知-115.11.8(日)2026 全方位心血管照護： 從血脂、血壓、到中風預防 Comprehensive Cardiovascular Care : From Lipids and Hypertension to Stroke Prevention in AF (Online)",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-08",
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/e6fee194c5f14a8b94262b6d5ce0ead8"
     }
   ]
 }
