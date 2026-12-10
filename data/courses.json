@@ -1,19 +1,9 @@
 {
-  "updated": "2026-12-09T09:06:05.385701+00:00",
-  "count": 359,
+  "updated": "2026-12-10T00:04:04.927235+00:00",
+  "count": 358,
   "course_count": 195,
-  "news_count": 164,
+  "news_count": 163,
   "items": [
-    {
-      "id": "9c9178b84474",
-      "title": "116年臨床毒藥物專科醫師訓練計畫招生公告",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-09",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/11/Details/1695"
-    },
     {
       "id": "0695c9fdee04",
       "title": "外傷繼續教育課程 急重症醫療中心與急診科",
@@ -1265,16 +1255,6 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
     },
     {
-      "id": "63f015607b16",
-      "title": "115年度基層醫療抗生素管理及感染管制教育訓練－中區",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/e440490b7e0f468da0e14f028621b486"
-    },
-    {
       "id": "1c2d41a091c2",
       "title": "【精準控壓・整合照護:從血壓達標到全人健康】 Precision Blood Pressure Control, Integrated Care: From Blood Pressure Targets to Whole-Person Health 實體活動",
       "source": "台灣家庭醫學醫學會",
@@ -1283,6 +1263,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/4b35b4e117f74287ac32a4b7a7cc1f40"
+    },
+    {
+      "id": "e1be58d236df",
+      "title": "2026年臺灣憂鬱症防治協會第十一屆第二次年會暨學術研討會「校園心理健康促進的新思維」",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/52b1ec3a9cee4c2b8875751f2849258f"
     },
     {
       "id": "66c5583e6cfa",
@@ -3052,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=4f29b9e45&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=bc6cef885&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3062,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=4f29b9e45&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=bc6cef885&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3072,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=4f29b9e45&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=bc6cef885&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3082,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=4f29b9e45&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=bc6cef885&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3092,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=4f29b9e45&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=bc6cef885&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3313,6 +3303,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
+    },
+    {
+      "id": "9c9178b84474",
+      "title": "116年臨床毒藥物專科醫師訓練計畫招生公告",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-09",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1695"
     },
     {
       "id": "5624900757fb",
@@ -3583,16 +3583,6 @@
       "date": "2026-11-10",
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/82a3999d5c934b6ca43dce4c6f1aebe1"
-    },
-    {
-      "id": "018d3ce8a6d0",
-      "title": "你的觀察，可能比你想像的更重要 － 從風險通報談風險管理",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "news",
-      "date": "2026-11-09",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/11/blog-post.html"
     }
   ]
 }
