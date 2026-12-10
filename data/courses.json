@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10T00:04:04.927235+00:00",
-  "count": 358,
+  "updated": "2026-12-10T13:03:22.632772+00:00",
+  "count": 360,
   "course_count": 195,
-  "news_count": 163,
+  "news_count": 165,
   "items": [
     {
       "id": "0695c9fdee04",
@@ -23,6 +23,26 @@
       "date": "2026-12-10",
       "deadline": "2026-12-10",
       "url": "https://www.sem.org.tw/Activity/B/Details/33491"
+    },
+    {
+      "id": "44689c5d2776",
+      "title": "【1151219梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊",
+      "source": "中華緊急救護技術員協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": "2026-12-10",
+      "deadline": null,
+      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261210161025"
+    },
+    {
+      "id": "f68299fdd624",
+      "title": "從熟練到調適：災害演習的兩種情境設計思維",
+      "source": "台灣緊急應變管理協會",
+      "cat": "台灣協會",
+      "type": "news",
+      "date": "2026-12-10",
+      "deadline": null,
+      "url": "https://temataiwan.blogspot.com/2026/12/blog-post.html"
     },
     {
       "id": "8f8880db531c",
@@ -775,8 +795,28 @@
       "url": "http://www.trauma.org.tw/news/index.asp?/94.html"
     },
     {
-      "id": "5132f2172238",
-      "title": "【甄審資訊】115年專科醫師甄審筆試地點公告...",
+      "id": "c63b489c6ca5",
+      "title": "【甄審資訊】115年外傷專科醫師甄審口試資訊...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "http://www.trauma.org.tw/news/index.asp?/98.html"
+    },
+    {
+      "id": "de9793159152",
+      "title": "【甄審資訊】115年外傷專科醫師甄審筆試結果公告...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "http://www.trauma.org.tw/news/index.asp?/97.html"
+    },
+    {
+      "id": "78e1c9644735",
+      "title": "【甄審資訊】115年外傷專科醫師甄審筆試資訊...",
       "source": "台灣外傷醫學會",
       "cat": "台灣學會",
       "type": "news",
@@ -793,16 +833,6 @@
       "date": null,
       "deadline": null,
       "url": "http://www.trauma.org.tw/news/index.asp?/78.html"
-    },
-    {
-      "id": "1cfee8fade00",
-      "title": "誠徵醫學會秘書...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "http://www.trauma.org.tw/news/index.asp?/74.html"
     },
     {
       "id": "86005a8326cc",
@@ -1565,6 +1595,16 @@
       "url": "https://www.tana.org.tw/news/news_info.asp?/1102.html"
     },
     {
+      "id": "5fd26b0d2f8f",
+      "title": "台灣麻醉專科護理學會 祝大家聖誕快樂",
+      "source": "台灣麻醉專科護理學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tana.org.tw/news/news_info.asp?/1104.html"
+    },
+    {
       "id": "10f1f343f668",
       "title": "116年學術論文發表徵稿暨海報競賽公告",
       "source": "台灣麻醉專科護理學會",
@@ -1583,16 +1623,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/learn_info.asp?/796.html"
-    },
-    {
-      "id": "0f74c6051b5c",
-      "title": "未確認款項認領公告",
-      "source": "台灣麻醉專科護理學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tana.org.tw/news/news_info.asp?/1095.html"
     },
     {
       "id": "a4e86635097c",
@@ -3042,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=bc6cef885&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=bdbcdb1a4&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3052,17 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=bc6cef885&_ss=r"
-    },
-    {
-      "id": "b19e6d367f80",
-      "title": "Saline Lock Kit",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=bc6cef885&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=bdbcdb1a4&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3072,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=bc6cef885&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=bdbcdb1a4&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3082,7 +3102,17 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=bc6cef885&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=bdbcdb1a4&_ss=r"
+    },
+    {
+      "id": "d2c82641e992",
+      "title": "Medic Trauma Sheet Bag",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=bdbcdb1a4&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3363,16 +3393,6 @@
       "date": "2026-12-01",
       "deadline": null,
       "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261130162741"
-    },
-    {
-      "id": "773a6b5ea4df",
-      "title": "【1151205梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊",
-      "source": "中華緊急救護技術員協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2026-12-01",
-      "deadline": null,
-      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261130102752"
     },
     {
       "id": "353a521b3d74",

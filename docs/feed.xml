@@ -5,7 +5,7 @@
   <link>https://emsipbyluke.netlify.app</link>
   <description>自動彙整台灣及國際急救相關單位課程與最新消息</description>
   <language>zh-TW</language>
-  <lastBuildDate>Thu, 10 Dec 2026 00:04:04 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 13:03:22 +0000</lastBuildDate>
   <ttl>180</ttl>
   <item>
     <title>【課程】外傷繼續教育課程 急重症醫療中心與急診科</title>
@@ -22,6 +22,22 @@
     <pubDate>2026-12-10</pubDate>
     <category>台灣急診醫學會 - 台灣學會</category>
     <description>【課程】115年下半年高雄榮民總醫院內科部總查房暨臨床病理討論會 高雄榮民總醫院內科部（來源：台灣急診醫學會）</description>
+  </item>
+  <item>
+    <title>【課程】【1151219梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊</title>
+    <link>https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261210161025</link>
+    <guid>https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261210161025</guid>
+    <pubDate>2026-12-10</pubDate>
+    <category>中華緊急救護技術員協會 - 台灣協會</category>
+    <description>【課程】【1151219梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊（來源：中華緊急救護技術員協會）</description>
+  </item>
+  <item>
+    <title>【消息】從熟練到調適：災害演習的兩種情境設計思維</title>
+    <link>https://temataiwan.blogspot.com/2026/12/blog-post.html</link>
+    <guid>https://temataiwan.blogspot.com/2026/12/blog-post.html</guid>
+    <pubDate>2026-12-10</pubDate>
+    <category>台灣緊急應變管理協會 - 台灣協會</category>
+    <description>【消息】從熟練到調適：災害演習的兩種情境設計思維（來源：台灣緊急應變管理協會）</description>
   </item>
   <item>
     <title>【課程】高級心臟救命術（ACLS) 員榮醫療社團法人員榮醫院員生院區</title>
@@ -470,22 +486,6 @@
     <pubDate>2027-06-19</pubDate>
     <category>米亞桑戶外中心 - 台灣急救社群</category>
     <description>【課程】2027/06/19-06/22 WAFA野外進階急救訓練(北部場)（來源：米亞桑戶外中心）</description>
-  </item>
-  <item>
-    <title>【課程】2027/06/19-06/22 WAFA(Wilderness Advanced First- Aid)進階野外急救訓練</title>
-    <link>https://www.formosa-adventure.com/product_description.php?PNo=100</link>
-    <guid>https://www.formosa-adventure.com/product_description.php?PNo=100</guid>
-    <pubDate>2027-06-19</pubDate>
-    <category>小島探險 - 台灣急救社群</category>
-    <description>【課程】2027/06/19-06/22 WAFA(Wilderness Advanced First- Aid)進階野外急救訓練（來源：小島探險）</description>
-  </item>
-  <item>
-    <title>【課程】2027/06/19-06/22 WAFA 四日進階野外急救訓練（台北）</title>
-    <link>https://mttigertw.com/lectureInfo/188/</link>
-    <guid>https://mttigertw.com/lectureInfo/188/</guid>
-    <pubDate>2027-06-19</pubDate>
-    <category>羌虎跨域生活 - 台灣急救社群</category>
-    <description>【課程】2027/06/19-06/22 WAFA 四日進階野外急救訓練（台北）（來源：羌虎跨域生活）</description>
   </item>
 </channel>
 </rss>
