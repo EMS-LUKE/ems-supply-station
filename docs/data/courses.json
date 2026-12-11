@@ -1,49 +1,9 @@
 {
-  "updated": "2026-12-10T13:03:22.632772+00:00",
-  "count": 360,
-  "course_count": 195,
-  "news_count": 165,
+  "updated": "2026-12-11T07:31:20.352432+00:00",
+  "count": 361,
+  "course_count": 194,
+  "news_count": 167,
   "items": [
-    {
-      "id": "0695c9fdee04",
-      "title": "外傷繼續教育課程 急重症醫療中心與急診科",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-10",
-      "deadline": "2026-12-10",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33503"
-    },
-    {
-      "id": "a0246da40c0f",
-      "title": "115年下半年高雄榮民總醫院內科部總查房暨臨床病理討論會 高雄榮民總醫院內科部",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-10",
-      "deadline": "2026-12-10",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33491"
-    },
-    {
-      "id": "44689c5d2776",
-      "title": "【1151219梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊",
-      "source": "中華緊急救護技術員協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2026-12-10",
-      "deadline": null,
-      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261210161025"
-    },
-    {
-      "id": "f68299fdd624",
-      "title": "從熟練到調適：災害演習的兩種情境設計思維",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "news",
-      "date": "2026-12-10",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/12/blog-post.html"
-    },
     {
       "id": "8f8880db531c",
       "title": "高級心臟救命術（ACLS) 員榮醫療社團法人員榮醫院員生院區",
@@ -125,14 +85,14 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/9d86e6f7179a4ea180d5482eb5386762"
     },
     {
-      "id": "2bb1f7cd1f43",
-      "title": "AHA ACLS provider hybrid 高雄長庚急診醫學部",
-      "source": "台灣急診醫學會",
+      "id": "9e076eb3dd29",
+      "title": "上課通知-115.12.16(三)從政策到診間: Semaglutide 如何提升基層代謝照護成效-線上直播",
+      "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-18",
-      "deadline": "2026-12-18",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33518"
+      "type": "news",
+      "date": "2026-12-16",
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/1f88d9cf20b745f2b4d95ed8e3e45150"
     },
     {
       "id": "62570103abc2",
@@ -725,6 +685,16 @@
       "url": "https://www.seccm.org.tw/news/acls_course_info.asp?/780.html#here"
     },
     {
+      "id": "6d02db74e64d",
+      "title": "【國際會議】KSCCM-ACCC 2027- April 22 (Thu) - 23 (Fri), 2027 Songdo Convensia, Incheon, Korea",
+      "source": "台灣急救加護醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/821.html#here"
+    },
+    {
       "id": "3f38765bd0a2",
       "title": "《台灣高血鉀急性處置專家聯合共識》公開徵詢意見",
       "source": "台灣急救加護醫學會",
@@ -753,6 +723,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/811.html#here"
+    },
+    {
+      "id": "3826b68f876d",
+      "title": "【公告】部定專科「重症醫學科」相關事宜",
+      "source": "台灣急救加護醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/796.html#here"
     },
     {
       "id": "5976222d7829",
@@ -1285,16 +1265,6 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
     },
     {
-      "id": "1c2d41a091c2",
-      "title": "【精準控壓・整合照護:從血壓達標到全人健康】 Precision Blood Pressure Control, Integrated Care: From Blood Pressure Targets to Whole-Person Health 實體活動",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/4b35b4e117f74287ac32a4b7a7cc1f40"
-    },
-    {
       "id": "e1be58d236df",
       "title": "2026年臺灣憂鬱症防治協會第十一屆第二次年會暨學術研討會「校園心理健康促進的新思維」",
       "source": "台灣家庭醫學醫學會",
@@ -1303,6 +1273,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/52b1ec3a9cee4c2b8875751f2849258f"
+    },
+    {
+      "id": "9e8b5a145bd8",
+      "title": "第六屆第一次會員大會暨學術研討會",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/97e37f1ca4234364ae1924a39d46c0ea"
     },
     {
       "id": "66c5583e6cfa",
@@ -1545,16 +1525,6 @@
       "url": "https://www.tana.org.tw/ecu/vedio_list.asp"
     },
     {
-      "id": "9e061ab30eb6",
-      "title": "麻醉護理衛教教材製作競賽活動開始了喔！",
-      "source": "台灣麻醉專科護理學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tana.org.tw/news/news_info.asp?/1099.html"
-    },
-    {
       "id": "97b637156841",
       "title": "116年北區學術研討會",
       "source": "台灣麻醉專科護理學會",
@@ -1573,6 +1543,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/learn_info.asp?/799.html"
+    },
+    {
+      "id": "10a585ef7f40",
+      "title": "115年麻醉專科護理師甄審口試模擬教學課程",
+      "source": "台灣麻醉專科護理學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tana.org.tw/news/learn_info.asp?/798.html"
     },
     {
       "id": "7f4077aab8c4",
@@ -3072,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=bdbcdb1a4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=6b97b7843&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3082,7 +3062,17 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=bdbcdb1a4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=6b97b7843&_ss=r"
+    },
+    {
+      "id": "b19e6d367f80",
+      "title": "Saline Lock Kit",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=6b97b7843&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3092,17 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=bdbcdb1a4&_ss=r"
-    },
-    {
-      "id": "4d680f23a2b4",
-      "title": "TacMed™ Pocket Medical",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=bdbcdb1a4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=6b97b7843&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3112,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=bdbcdb1a4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=6b97b7843&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3333,6 +3313,46 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
+    },
+    {
+      "id": "0695c9fdee04",
+      "title": "外傷繼續教育課程 急重症醫療中心與急診科",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-10",
+      "deadline": "2026-12-10",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33503"
+    },
+    {
+      "id": "a0246da40c0f",
+      "title": "115年下半年高雄榮民總醫院內科部總查房暨臨床病理討論會 高雄榮民總醫院內科部",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-10",
+      "deadline": "2026-12-10",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33491"
+    },
+    {
+      "id": "44689c5d2776",
+      "title": "【1151219梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊",
+      "source": "中華緊急救護技術員協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": "2026-12-10",
+      "deadline": null,
+      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261210161025"
+    },
+    {
+      "id": "f68299fdd624",
+      "title": "從熟練到調適：災害演習的兩種情境設計思維",
+      "source": "台灣緊急應變管理協會",
+      "cat": "台灣協會",
+      "type": "news",
+      "date": "2026-12-10",
+      "deadline": null,
+      "url": "https://temataiwan.blogspot.com/2026/12/blog-post.html"
     },
     {
       "id": "9c9178b84474",
@@ -3593,16 +3613,6 @@
       "date": "2026-11-14",
       "deadline": null,
       "url": "https://miasan.com/event/wems20261114/"
-    },
-    {
-      "id": "309399815d0e",
-      "title": "上課通知-115.11.10(二)StrokePrevention in AF : What do you need to know ?",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-10",
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/82a3999d5c934b6ca43dce4c6f1aebe1"
     }
   ]
 }
