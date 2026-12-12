@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-11T07:31:20.352432+00:00",
-  "count": 361,
-  "course_count": 194,
+  "updated": "2026-12-12T02:09:26.743703+00:00",
+  "count": 360,
+  "course_count": 193,
   "news_count": 167,
   "items": [
     {
-      "id": "8f8880db531c",
-      "title": "高級心臟救命術（ACLS) 員榮醫療社團法人員榮醫院員生院區",
+      "id": "ad6cdb86d9c8",
+      "title": "戰傷醫學暨急救站人員教育訓練工作坊 台北市立聯合醫院和平婦幼院區急診科",
       "source": "台灣急診醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": "2026-12-12",
-      "deadline": "2026-11-01",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33507"
+      "deadline": "2026-12-12",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33525"
     },
     {
       "id": "00774be8e9e7",
@@ -23,16 +23,6 @@
       "date": "2026-12-12",
       "deadline": "2026-11-30",
       "url": "http://www.trauma.org.tw/active/index.asp?/34.html"
-    },
-    {
-      "id": "8977206603ef",
-      "title": "新生兒高級急救救命術(NRP)訓練課程",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-12",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28424"
     },
     {
       "id": "08518396f20a",
@@ -123,6 +113,16 @@
       "date": "2026-12-19",
       "deadline": null,
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28430"
+    },
+    {
+      "id": "4a927816cc75",
+      "title": "南區聯合病例討論會",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-19",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28138"
     },
     {
       "id": "6065c8e147d7",
@@ -685,6 +685,16 @@
       "url": "https://www.seccm.org.tw/news/acls_course_info.asp?/780.html#here"
     },
     {
+      "id": "681958c2298b",
+      "title": "2027年年會廠商贊助方案",
+      "source": "台灣急救加護醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/822.html#here"
+    },
+    {
       "id": "6d02db74e64d",
       "title": "【國際會議】KSCCM-ACCC 2027- April 22 (Thu) - 23 (Fri), 2027 Songdo Convensia, Incheon, Korea",
       "source": "台灣急救加護醫學會",
@@ -713,16 +723,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/819.html#here"
-    },
-    {
-      "id": "853a11b5608b",
-      "title": "【Call For Abstract】The APACCM 2026 congress November. 4-6, 2026 Manila",
-      "source": "台灣急救加護醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/811.html#here"
     },
     {
       "id": "3826b68f876d",
@@ -1265,16 +1265,6 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
     },
     {
-      "id": "e1be58d236df",
-      "title": "2026年臺灣憂鬱症防治協會第十一屆第二次年會暨學術研討會「校園心理健康促進的新思維」",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/52b1ec3a9cee4c2b8875751f2849258f"
-    },
-    {
       "id": "9e8b5a145bd8",
       "title": "第六屆第一次會員大會暨學術研討會",
       "source": "台灣家庭醫學醫學會",
@@ -1283,6 +1273,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/97e37f1ca4234364ae1924a39d46c0ea"
+    },
+    {
+      "id": "ec8d9480f679",
+      "title": "115年度老人及癌症醫療照護研討會(12)",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/030ac82b14fd4c898714b67465df3df1"
     },
     {
       "id": "66c5583e6cfa",
@@ -2135,6 +2135,16 @@
       "url": "https://www.ntuh.gov.tw"
     },
     {
+      "id": "bad8e31ab40e",
+      "title": "臺大醫院兒童醫院115年度聖誕節節慶系列活動",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1086"
+    },
+    {
       "id": "ed2ee3e5b76a",
       "title": "「聽那裡說故事！」候診區說故事活動開跑囉！",
       "source": "臺大兒童醫院",
@@ -2143,16 +2153,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=771"
-    },
-    {
-      "id": "5bb633d2fb9b",
-      "title": "臺大醫院115年度母親節節慶關懷活動",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1050"
     },
     {
       "id": "5fe5f71089fa",
@@ -3052,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=6b97b7843&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=90d938e62&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3062,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=6b97b7843&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=90d938e62&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3072,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=6b97b7843&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=90d938e62&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3082,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=6b97b7843&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=90d938e62&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3092,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=6b97b7843&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=90d938e62&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3323,16 +3323,6 @@
       "date": "2026-12-10",
       "deadline": "2026-12-10",
       "url": "https://www.sem.org.tw/Activity/B/Details/33503"
-    },
-    {
-      "id": "a0246da40c0f",
-      "title": "115年下半年高雄榮民總醫院內科部總查房暨臨床病理討論會 高雄榮民總醫院內科部",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-10",
-      "deadline": "2026-12-10",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33491"
     },
     {
       "id": "44689c5d2776",
