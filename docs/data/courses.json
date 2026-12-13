@@ -1,39 +1,9 @@
 {
-  "updated": "2026-12-12T17:44:28.711347+00:00",
+  "updated": "2026-12-13T07:21:28.816012+00:00",
   "count": 359,
   "course_count": 192,
   "news_count": 167,
   "items": [
-    {
-      "id": "ad6cdb86d9c8",
-      "title": "戰傷醫學暨急救站人員教育訓練工作坊 台北市立聯合醫院和平婦幼院區急診科",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-12",
-      "deadline": "2026-12-12",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33525"
-    },
-    {
-      "id": "00774be8e9e7",
-      "title": "2026外傷教育課程-桃竹苗地區(Ⅲ)...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-12",
-      "deadline": "2026-11-30",
-      "url": "http://www.trauma.org.tw/active/index.asp?/34.html"
-    },
-    {
-      "id": "91714c651008",
-      "title": "2026/12/12-12/15 WAFA野外進階急救訓練(北部場)",
-      "source": "米亞桑戶外中心",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": "2026-12-12",
-      "deadline": null,
-      "url": "https://miasan.com/event/wafa20261212/"
-    },
     {
       "id": "b352b177549e",
       "title": "上課通知-115.12.13(日)Meet the Expert-CLEAR Asia Summit--Hyperlipidemia Management Forum",
@@ -43,16 +13,6 @@
       "date": "2026-12-13",
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/ae0ab64e70c74bbfbff8e629ce90fc70"
-    },
-    {
-      "id": "a7e9b7c48a09",
-      "title": "新生兒高級救命術(NRP)訓練課程",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-13",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28419"
     },
     {
       "id": "c14a6aad8e30",
@@ -125,6 +85,16 @@
       "url": "https://forms.gle/2baLpvQBMTdRJLdf6"
     },
     {
+      "id": "5bdffcab215a",
+      "title": "新生兒(含早產兒)診療及照護研討暨教學",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-23",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28423"
+    },
+    {
       "id": "f40e310127a9",
       "title": "急診外傷訓練(ETTC) 員榮醫療社團法人員榮醫院員生院區",
       "source": "台灣急診醫學會",
@@ -165,16 +135,6 @@
       "url": "https://www.sem.org.tw/Activity/A/Details/33459"
     },
     {
-      "id": "9e64beaa155a",
-      "title": "高級小兒救命術PALS +APLS Provider Course課程",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2027-01-09",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28437"
-    },
-    {
       "id": "a3305bad8ba4",
       "title": "116年新⽣兒⾼級救命術(NRP)訓練課程",
       "source": "台灣新生兒科醫學會",
@@ -183,6 +143,16 @@
       "date": "2027-01-09",
       "deadline": null,
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28431"
+    },
+    {
+      "id": "9e64beaa155a",
+      "title": "高級小兒救命術PALS +APLS Provider Course課程",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-01-09",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28437"
     },
     {
       "id": "ad1d5f52d7a1",
@@ -3042,7 +3012,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=732a180ef&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=a8bb16a16&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3052,7 +3022,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=732a180ef&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=a8bb16a16&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3062,7 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=732a180ef&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=a8bb16a16&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3072,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=732a180ef&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=a8bb16a16&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3082,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=732a180ef&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=a8bb16a16&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3303,6 +3273,36 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
+    },
+    {
+      "id": "ad6cdb86d9c8",
+      "title": "戰傷醫學暨急救站人員教育訓練工作坊 台北市立聯合醫院和平婦幼院區急診科",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-12",
+      "deadline": "2026-12-12",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33525"
+    },
+    {
+      "id": "00774be8e9e7",
+      "title": "2026外傷教育課程-桃竹苗地區(Ⅲ)...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-12",
+      "deadline": "2026-11-30",
+      "url": "http://www.trauma.org.tw/active/index.asp?/34.html"
+    },
+    {
+      "id": "91714c651008",
+      "title": "2026/12/12-12/15 WAFA野外進階急救訓練(北部場)",
+      "source": "米亞桑戶外中心",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": "2026-12-12",
+      "deadline": null,
+      "url": "https://miasan.com/event/wafa20261212/"
     },
     {
       "id": "0695c9fdee04",
