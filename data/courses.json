@@ -1,19 +1,9 @@
 {
-  "updated": "2026-12-13T07:21:28.816012+00:00",
-  "count": 359,
-  "course_count": 192,
+  "updated": "2026-12-14T00:31:31.470404+00:00",
+  "count": 358,
+  "course_count": 191,
   "news_count": 167,
   "items": [
-    {
-      "id": "b352b177549e",
-      "title": "上課通知-115.12.13(日)Meet the Expert-CLEAR Asia Summit--Hyperlipidemia Management Forum",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-13",
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/ae0ab64e70c74bbfbff8e629ce90fc70"
-    },
     {
       "id": "c14a6aad8e30",
       "title": "2027年WONCA亞太區域會議將於2027年4月22-25日於香港舉行！投稿延長至115/12/15止",
@@ -1225,16 +1215,6 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
     },
     {
-      "id": "9e8b5a145bd8",
-      "title": "第六屆第一次會員大會暨學術研討會",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/97e37f1ca4234364ae1924a39d46c0ea"
-    },
-    {
       "id": "ec8d9480f679",
       "title": "115年度老人及癌症醫療照護研討會(12)",
       "source": "台灣家庭醫學醫學會",
@@ -1243,6 +1223,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/030ac82b14fd4c898714b67465df3df1"
+    },
+    {
+      "id": "29b4aef15b62",
+      "title": "「兒童氣喘治療2026」研討會",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/c9826456675a47cb9f29c53e7f308850"
     },
     {
       "id": "66c5583e6cfa",
@@ -1275,6 +1265,16 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/0e00976c95ae444c976c7ad92105cee0"
     },
     {
+      "id": "b07ebbf8ce9b",
+      "title": "【課前通知】115年家庭醫師整合性照護計畫暨地區醫院全人全社區照護計畫訓練課程-高醫-專業教育-12/20場次",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/a1701ccf1f894ff48a34c304021ec801"
+    },
+    {
       "id": "2c31c32c3fc2",
       "title": "歡迎報名參加116年「戒菸服務教育訓練課程」",
       "source": "台灣家庭醫學醫學會",
@@ -1283,16 +1283,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/1566e1e7c0074ce49a1263c49f041d2d"
-    },
-    {
-      "id": "064e5d583200",
-      "title": "轉知 國健署-其製作之子宮頸癌篩檢宣導海報及影片，歡迎會員運用於相關衛教宣導",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/e925097a0a014357b02746acdc518b0c"
     },
     {
       "id": "bd588bd49cc7",
@@ -3012,7 +3002,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=a8bb16a16&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=e5ceed104&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3022,7 +3012,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=a8bb16a16&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=e5ceed104&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3032,7 +3022,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=a8bb16a16&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=e5ceed104&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3042,17 +3032,17 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=a8bb16a16&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=e5ceed104&_ss=r"
     },
     {
-      "id": "d2c82641e992",
-      "title": "Medic Trauma Sheet Bag",
+      "id": "4d680f23a2b4",
+      "title": "TacMed™ Pocket Medical",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=a8bb16a16&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=e5ceed104&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3275,14 +3265,14 @@
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
     },
     {
-      "id": "ad6cdb86d9c8",
-      "title": "戰傷醫學暨急救站人員教育訓練工作坊 台北市立聯合醫院和平婦幼院區急診科",
-      "source": "台灣急診醫學會",
+      "id": "b352b177549e",
+      "title": "上課通知-115.12.13(日)Meet the Expert-CLEAR Asia Summit--Hyperlipidemia Management Forum",
+      "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-12",
-      "deadline": "2026-12-12",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33525"
+      "type": "news",
+      "date": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/ae0ab64e70c74bbfbff8e629ce90fc70"
     },
     {
       "id": "00774be8e9e7",
