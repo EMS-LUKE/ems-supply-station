@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14T18:25:17.017402+00:00",
-  "count": 361,
-  "course_count": 192,
-  "news_count": 169,
+  "updated": "2026-12-15T15:19:54.700380+00:00",
+  "count": 357,
+  "course_count": 187,
+  "news_count": 170,
   "items": [
     {
       "id": "3e493e592311",
@@ -23,6 +23,16 @@
       "date": "2026-12-15",
       "deadline": "2026-12-15",
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/9d86e6f7179a4ea180d5482eb5386762"
+    },
+    {
+      "id": "99d28180aab8",
+      "title": "【公告】學會年度關帳通知",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-15",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/news_content.aspx?id=717"
     },
     {
       "id": "9e076eb3dd29",
@@ -333,6 +343,16 @@
       "date": "2027-03-06",
       "deadline": null,
       "url": "https://mttigertw.com/lectureInfo/189/"
+    },
+    {
+      "id": "f1e9797bb29b",
+      "title": "第十六屆第四次會員大會暨第三十七屆學術討論會暨第八次新生兒醫護研討會",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-03-14",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28444"
     },
     {
       "id": "f74d15c9d7e8",
@@ -3032,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=e74e4cb51&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=97494e84c&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3042,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=e74e4cb51&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=97494e84c&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3052,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=e74e4cb51&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=97494e84c&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3062,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=e74e4cb51&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=97494e84c&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3072,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=e74e4cb51&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=97494e84c&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3553,66 +3573,6 @@
       "date": "2026-11-15",
       "deadline": "2026-11-15",
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/e6146e0283544650b14a8c73d6a07840"
-    },
-    {
-      "id": "57b44bc36079",
-      "title": "2026/11/14 學術年會口頭發表得獎名單",
-      "source": "台灣實證醫學學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-14",
-      "deadline": null,
-      "url": "https://www.tebma.org.tw/event/list/view/2c1a39f064c4a01a76c81be6669b0392"
-    },
-    {
-      "id": "bdcbf2f9a3af",
-      "title": "2026/11/14 學術年會優秀論文得獎名單",
-      "source": "台灣實證醫學學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-14",
-      "deadline": null,
-      "url": "https://www.tebma.org.tw/event/list/view/2c1a39f064c4a01a76c81be6669b0392"
-    },
-    {
-      "id": "ea308325940d",
-      "title": "2026台灣實證醫學學會學術年會",
-      "source": "台灣實證醫學學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-14",
-      "deadline": null,
-      "url": "https://www.tebma.org.tw/event/list/view/2c1a39f064c4a01a76c81be6669b0392"
-    },
-    {
-      "id": "a5b6f0731389",
-      "title": "2026/11/14(六) 台灣實證醫學學會學術年會2026-06-08",
-      "source": "台灣實證醫學學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-14",
-      "deadline": null,
-      "url": "https://www.tebma.org.tw/event/list"
-    },
-    {
-      "id": "d31ff383b8c0",
-      "title": "2026/11/14 台灣實證醫學學會學術年會",
-      "source": "台灣實證醫學學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-14",
-      "deadline": null,
-      "url": "https://www.tebma.org.tw/event/list"
-    },
-    {
-      "id": "763ad854bfda",
-      "title": "2026/11/14-11/15+11/21-11/23 野外醫療救護 -WEMS",
-      "source": "米亞桑戶外中心",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": "2026-11-14",
-      "deadline": null,
-      "url": "https://miasan.com/event/wems20261114/"
     }
   ]
 }
