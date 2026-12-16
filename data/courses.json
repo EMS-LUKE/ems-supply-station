@@ -1,39 +1,9 @@
 {
-  "updated": "2026-12-15T15:19:54.700380+00:00",
-  "count": 357,
-  "course_count": 187,
-  "news_count": 170,
+  "updated": "2026-12-16T08:26:03.138767+00:00",
+  "count": 356,
+  "course_count": 188,
+  "news_count": 168,
   "items": [
-    {
-      "id": "3e493e592311",
-      "title": "從全人醫療談全人照護教學 嘉義基督教醫院",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-15",
-      "deadline": "2026-12-15",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33544"
-    },
-    {
-      "id": "c14a6aad8e30",
-      "title": "2027年WONCA亞太區域會議將於2027年4月22-25日於香港舉行！投稿延長至115/12/15止",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-15",
-      "deadline": "2026-12-15",
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/9d86e6f7179a4ea180d5482eb5386762"
-    },
-    {
-      "id": "99d28180aab8",
-      "title": "【公告】學會年度關帳通知",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-15",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/news_content.aspx?id=717"
-    },
     {
       "id": "9e076eb3dd29",
       "title": "上課通知-115.12.16(三)從政策到診間: Semaglutide 如何提升基層代謝照護成效-線上直播",
@@ -745,6 +715,26 @@
       "url": "http://www.trauma.org.tw/news/index.asp?/73.html"
     },
     {
+      "id": "b4df37478749",
+      "title": "公告2027年『外傷教育課程』活動計劃表...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "http://www.trauma.org.tw/news/index.asp?/100.html"
+    },
+    {
+      "id": "73523b8fcb4d",
+      "title": "公告2027年『ATLS課程』活動計劃表【含一般課程及再認證課程】...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "http://www.trauma.org.tw/news/index.asp?/99.html"
+    },
+    {
       "id": "756917ce00ef",
       "title": "【ATLS報名】116年度「再認證」課程報名資訊（含報名表）...",
       "source": "台灣外傷醫學會",
@@ -753,16 +743,6 @@
       "date": null,
       "deadline": null,
       "url": "http://www.trauma.org.tw/news/index.asp?/95.html"
-    },
-    {
-      "id": "ca6489cb18c5",
-      "title": "【ATLS報名】116年度「一般課程」課程報名資訊（含報名表）...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "http://www.trauma.org.tw/news/index.asp?/94.html"
     },
     {
       "id": "c63b489c6ca5",
@@ -793,16 +773,6 @@
       "date": null,
       "deadline": null,
       "url": "http://www.trauma.org.tw/news/index.asp?/88.html"
-    },
-    {
-      "id": "57654c31c3ba",
-      "title": "【甄審資訊】115年專科醫師甄審公告...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "http://www.trauma.org.tw/news/index.asp?/78.html"
     },
     {
       "id": "86005a8326cc",
@@ -1555,8 +1525,8 @@
       "url": "https://www.tana.org.tw/files/reg/IFNA.pdf"
     },
     {
-      "id": "346c4d8d2e82",
-      "title": "麻醉專科護理師證書更新（換證）作業~~~非常重要",
+      "id": "826fb7aad90a",
+      "title": "直播通知~麻醉專科護理師證書更新（換證）作業，要辦線上說明會喔~~~",
       "source": "台灣麻醉專科護理學會",
       "cat": "台灣學會",
       "type": "news",
@@ -1575,6 +1545,16 @@
       "url": "https://www.tana.org.tw/news/news_info.asp?/1104.html"
     },
     {
+      "id": "346c4d8d2e82",
+      "title": "麻醉專科護理師證書更新（換證）作業~~~非常重要",
+      "source": "台灣麻醉專科護理學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tana.org.tw/news/news_info.asp?/1102.html"
+    },
+    {
       "id": "10f1f343f668",
       "title": "116年學術論文發表徵稿暨海報競賽公告",
       "source": "台灣麻醉專科護理學會",
@@ -1583,16 +1563,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/news_info.asp?/1098.html"
-    },
-    {
-      "id": "b7d3ba88a411",
-      "title": "代登~台灣麻醉醫學會雲嘉地區聯合討論會",
-      "source": "台灣麻醉專科護理學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tana.org.tw/news/learn_info.asp?/796.html"
     },
     {
       "id": "a4e86635097c",
@@ -3045,16 +3015,6 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "a27c87f97314",
-      "title": "Individual Patrol Officer Kit (IPOK)",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=97494e84c&_ss=r"
-    },
-    {
       "id": "6d97b963ef23",
       "title": "Mini Trauma Aid Kit (Mini-TAK)",
       "source": "Tactical Medicine Training & Equipment",
@@ -3062,7 +3022,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=97494e84c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=cdce6c366&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3072,17 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=97494e84c&_ss=r"
-    },
-    {
-      "id": "40b63028b17c",
-      "title": "TacMed™ Field Blood Transfusion Kit",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=97494e84c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=cdce6c366&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3092,7 +3042,27 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=97494e84c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=cdce6c366&_ss=r"
+    },
+    {
+      "id": "d2c82641e992",
+      "title": "Medic Trauma Sheet Bag",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=cdce6c366&_ss=r"
+    },
+    {
+      "id": "40b63028b17c",
+      "title": "TacMed™ Field Blood Transfusion Kit",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=cdce6c366&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3313,6 +3283,36 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
+    },
+    {
+      "id": "3e493e592311",
+      "title": "從全人醫療談全人照護教學 嘉義基督教醫院",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-15",
+      "deadline": "2026-12-15",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33544"
+    },
+    {
+      "id": "c14a6aad8e30",
+      "title": "2027年WONCA亞太區域會議將於2027年4月22-25日於香港舉行！投稿延長至115/12/15止",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-15",
+      "deadline": "2026-12-15",
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/9d86e6f7179a4ea180d5482eb5386762"
+    },
+    {
+      "id": "99d28180aab8",
+      "title": "【公告】學會年度關帳通知",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-15",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/news_content.aspx?id=717"
     },
     {
       "id": "b352b177549e",
@@ -3563,16 +3563,6 @@
       "date": "2026-11-16",
       "deadline": null,
       "url": "https://temataiwan.blogspot.com/2026/11/blog-post_16.html"
-    },
-    {
-      "id": "24e1fe585edd",
-      "title": "轉知 衛福部疾管署-公費流感抗病毒藥劑擴大使用條件適用期限延長至115年11月15日止",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-15",
-      "deadline": "2026-11-15",
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/e6146e0283544650b14a8c73d6a07840"
     }
   ]
 }
