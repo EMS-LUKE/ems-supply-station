@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-16T08:26:03.138767+00:00",
-  "count": 356,
+  "updated": "2026-12-16T19:21:20.212491+00:00",
+  "count": 357,
   "course_count": 188,
-  "news_count": 168,
+  "news_count": 169,
   "items": [
+    {
+      "id": "1c60c7b2f72f",
+      "title": "本會對三班護病比入法之聲明",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-16",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1698"
+    },
     {
       "id": "9e076eb3dd29",
       "title": "上課通知-115.12.16(三)從政策到診間: Semaglutide 如何提升基層代謝照護成效-線上直播",
@@ -2685,6 +2695,16 @@
       "url": "https://www.c-tecc.org/index.php/our-work/newsletters"
     },
     {
+      "id": "ec1a14bd881c",
+      "title": "C-TECC x NAEMT",
+      "source": "C-TECC",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.c-tecc.org/index.php/news/ctecc-naemt-partnership"
+    },
+    {
       "id": "63b65a592bac",
       "title": "TECC Guidelines Amendment Request",
       "source": "C-TECC",
@@ -2693,16 +2713,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.c-tecc.org/index.php/news/tecc-guidelines-amendments-dec2026"
-    },
-    {
-      "id": "d523c6f5cb85",
-      "title": "C-TECC x BRITMA",
-      "source": "C-TECC",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.c-tecc.org/index.php/news/ctecc-britma-partnership"
     },
     {
       "id": "fe9e49751244",
@@ -3022,7 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=cdce6c366&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=17d175327&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3032,27 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=cdce6c366&_ss=r"
-    },
-    {
-      "id": "4d680f23a2b4",
-      "title": "TacMed™ Pocket Medical",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=cdce6c366&_ss=r"
-    },
-    {
-      "id": "d2c82641e992",
-      "title": "Medic Trauma Sheet Bag",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=cdce6c366&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=17d175327&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3062,7 +3052,27 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=cdce6c366&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=17d175327&_ss=r"
+    },
+    {
+      "id": "4d680f23a2b4",
+      "title": "TacMed™ Pocket Medical",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=17d175327&_ss=r"
+    },
+    {
+      "id": "d2c82641e992",
+      "title": "Medic Trauma Sheet Bag",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=17d175327&_ss=r"
     },
     {
       "id": "715383a36e2a",
