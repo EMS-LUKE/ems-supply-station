@@ -1,29 +1,9 @@
 {
-  "updated": "2026-12-16T19:21:20.212491+00:00",
-  "count": 357,
-  "course_count": 188,
-  "news_count": 169,
+  "updated": "2026-12-17T01:47:36.907713+00:00",
+  "count": 354,
+  "course_count": 187,
+  "news_count": 167,
   "items": [
-    {
-      "id": "1c60c7b2f72f",
-      "title": "本會對三班護病比入法之聲明",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-16",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/11/Details/1698"
-    },
-    {
-      "id": "9e076eb3dd29",
-      "title": "上課通知-115.12.16(三)從政策到診間: Semaglutide 如何提升基層代謝照護成效-線上直播",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-16",
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/1f88d9cf20b745f2b4d95ed8e3e45150"
-    },
     {
       "id": "62570103abc2",
       "title": "JCMIT 2026 國際醫學資訊聯合研討會",
@@ -3025,24 +3005,14 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "6d97b963ef23",
-      "title": "Mini Trauma Aid Kit (Mini-TAK)",
+      "id": "4d680f23a2b4",
+      "title": "TacMed™ Pocket Medical",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=17d175327&_ss=r"
-    },
-    {
-      "id": "b19e6d367f80",
-      "title": "Saline Lock Kit",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=17d175327&_ss=r"
+      "url": "https://www.tactical-medicine.com/en-ca/products/tacmed-pocket-medical?_pos=1&_sid=85ccecd98&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3052,27 +3022,37 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=17d175327&_ss=r"
+      "url": "https://www.tactical-medicine.com/en-ca/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=85ccecd98&_ss=r"
     },
     {
-      "id": "4d680f23a2b4",
-      "title": "TacMed™ Pocket Medical",
+      "id": "25270ec14c56",
+      "title": "BloodBoxx™ Nesting Systems",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=17d175327&_ss=r"
+      "url": "https://www.tactical-medicine.com/en-ca/products/bloodboxx-nesting-systems?_pos=3&_sid=85ccecd98&_ss=r"
     },
     {
-      "id": "d2c82641e992",
-      "title": "Medic Trauma Sheet Bag",
+      "id": "e98a59a12ad9",
+      "title": "BloodBoxx™ EMS",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=17d175327&_ss=r"
+      "url": "https://www.tactical-medicine.com/en-ca/products/bloodboxx%E2%84%A2-ems?_pos=4&_sid=85ccecd98&_ss=r"
+    },
+    {
+      "id": "219b7752061b",
+      "title": "Digital Blood Pressure Cuff",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/en-ca/products/digital-blood-pressure-cuff?_pos=5&_sid=85ccecd98&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3295,14 +3275,24 @@
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
     },
     {
-      "id": "3e493e592311",
-      "title": "從全人醫療談全人照護教學 嘉義基督教醫院",
+      "id": "1c60c7b2f72f",
+      "title": "本會對三班護病比入法之聲明",
       "source": "台灣急診醫學會",
       "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-15",
-      "deadline": "2026-12-15",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33544"
+      "type": "news",
+      "date": "2026-12-16",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1698"
+    },
+    {
+      "id": "9e076eb3dd29",
+      "title": "上課通知-115.12.16(三)從政策到診間: Semaglutide 如何提升基層代謝照護成效-線上直播",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-16",
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/1f88d9cf20b745f2b4d95ed8e3e45150"
     },
     {
       "id": "c14a6aad8e30",
@@ -3553,26 +3543,6 @@
       "date": "2026-11-21",
       "deadline": null,
       "url": "http://www.trauma.org.tw/active/index.asp?/31.html"
-    },
-    {
-      "id": "7e863ed80fd5",
-      "title": "【重要公告】提醒慎防冒用本會名義發送電子郵件之詐騙",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-16",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/news_content.aspx?id=586"
-    },
-    {
-      "id": "02a565f6a535",
-      "title": "從災難醫療三大特性看醫院災難後勤管理",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "news",
-      "date": "2026-11-16",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/11/blog-post_16.html"
     }
   ]
 }
