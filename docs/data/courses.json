@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-18T03:41:44.741638+00:00",
+  "updated": "2026-12-18T11:58:52.578248+00:00",
   "count": 355,
   "course_count": 187,
   "news_count": 168,
   "items": [
+    {
+      "id": "e1e63adb03fc",
+      "title": "【1151223梯次】北區 初級救護技術員(EMT-1+) 繼續教育訓練 上課資訊",
+      "source": "中華緊急救護技術員協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": "2026-12-18",
+      "deadline": null,
+      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261218161258"
+    },
     {
       "id": "62570103abc2",
       "title": "JCMIT 2026 國際醫學資訊聯合研討會",
@@ -55,14 +65,14 @@
       "url": "https://forms.gle/2baLpvQBMTdRJLdf6"
     },
     {
-      "id": "5bdffcab215a",
-      "title": "新生兒(含早產兒)診療及照護研討暨教學",
+      "id": "f8a9622624b9",
+      "title": "北區聯合病例討論會",
       "source": "台灣新生兒科醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": "2026-12-23",
       "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28423"
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28128"
     },
     {
       "id": "f40e310127a9",
@@ -172,7 +182,7 @@
       "type": "course",
       "date": "2027-01-17",
       "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28429"
+      "url": "https://tsn-neonatology.com/event_content.aspx?id=28382"
     },
     {
       "id": "d40f33fdf67e",
@@ -1515,6 +1525,16 @@
       "url": "https://www.tana.org.tw/files/reg/IFNA.pdf"
     },
     {
+      "id": "55021abbeade",
+      "title": "麻醉專科護理師換照系統正式上線！",
+      "source": "台灣麻醉專科護理學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tana.org.tw/news/news_info.asp?/1106.html"
+    },
+    {
       "id": "826fb7aad90a",
       "title": "直播通知~麻醉專科護理師證書更新（換證）作業，要辦線上說明會喔~~~",
       "source": "台灣麻醉專科護理學會",
@@ -1543,16 +1563,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/news_info.asp?/1102.html"
-    },
-    {
-      "id": "10f1f343f668",
-      "title": "116年學術論文發表徵稿暨海報競賽公告",
-      "source": "台灣麻醉專科護理學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tana.org.tw/news/news_info.asp?/1098.html"
     },
     {
       "id": "a4e86635097c",
@@ -3012,7 +3022,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=34d5c8e8c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=c51c784eb&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3022,7 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=34d5c8e8c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=c51c784eb&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3032,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=34d5c8e8c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=c51c784eb&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3042,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=34d5c8e8c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=c51c784eb&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3052,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=34d5c8e8c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=c51c784eb&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3373,16 +3383,6 @@
       "date": "2026-12-10",
       "deadline": "2026-12-10",
       "url": "https://www.sem.org.tw/Activity/B/Details/33503"
-    },
-    {
-      "id": "44689c5d2776",
-      "title": "【1151219梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊",
-      "source": "中華緊急救護技術員協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2026-12-10",
-      "deadline": null,
-      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261210161025"
     },
     {
       "id": "f68299fdd624",
