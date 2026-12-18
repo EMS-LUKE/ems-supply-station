@@ -1,29 +1,9 @@
 {
-  "updated": "2026-12-17T21:49:08.510247+00:00",
+  "updated": "2026-12-18T03:41:44.741638+00:00",
   "count": 355,
   "course_count": 187,
   "news_count": 168,
   "items": [
-    {
-      "id": "c5fa58e1ccb7",
-      "title": "TEMTA 116年EMT-1課程優惠方案【關鍵時刻，讓自己成為生命第一線的守護者！】",
-      "source": "中華緊急救護技術員協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2026-12-17",
-      "deadline": null,
-      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261217143939"
-    },
-    {
-      "id": "3c479357317b",
-      "title": "以風險為導向：從災害演習設計到應變決策",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "news",
-      "date": "2026-12-17",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/12/blog-post_17.html"
-    },
     {
       "id": "62570103abc2",
       "title": "JCMIT 2026 國際醫學資訊聯合研討會",
@@ -3032,7 +3012,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=25908c524&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=34d5c8e8c&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3042,7 +3022,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=25908c524&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=34d5c8e8c&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3052,7 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=25908c524&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=34d5c8e8c&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3062,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=25908c524&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=34d5c8e8c&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3072,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=25908c524&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=34d5c8e8c&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3293,6 +3273,26 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
+    },
+    {
+      "id": "c5fa58e1ccb7",
+      "title": "TEMTA 116年EMT-1課程優惠方案【關鍵時刻，讓自己成為生命第一線的守護者！】",
+      "source": "中華緊急救護技術員協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": "2026-12-17",
+      "deadline": null,
+      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261217143939"
+    },
+    {
+      "id": "3c479357317b",
+      "title": "以風險為導向：從災害演習設計到應變決策",
+      "source": "台灣緊急應變管理協會",
+      "cat": "台灣協會",
+      "type": "news",
+      "date": "2026-12-17",
+      "deadline": null,
+      "url": "https://temataiwan.blogspot.com/2026/12/blog-post_17.html"
     },
     {
       "id": "1c60c7b2f72f",
