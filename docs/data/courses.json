@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:58:52.578248+00:00",
+  "updated": "2026-12-18T17:21:17.345541+00:00",
   "count": 355,
   "course_count": 187,
   "news_count": 168,
@@ -1065,6 +1065,26 @@
       "url": "https://tamis.org.tw/activity/42"
     },
     {
+      "id": "0b450857a37b",
+      "title": "| 【公告】本會第三屆理監事改選參選登記相關事宜，敬請有意參選之會員踴躍辦理登記 公告日期：2026 / 12 / 18",
+      "source": "台灣心肌梗塞學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://tamis.org.tw/activity/44/1293"
+    },
+    {
+      "id": "54fd7c7b5cda",
+      "title": "| 【公告】第三屆護心獎「台灣最佳心肌梗塞照護護理人員／護理團隊」甄選開跑 公告日期：2026 / 12 / 18",
+      "source": "台灣心肌梗塞學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://tamis.org.tw/activity/44/1292"
+    },
+    {
       "id": "c5327a6d0a2a",
       "title": "| 🌟 【TAMIS 超級心光大道－24首金曲】第十二首重磅登場：《你是我的眼》 🌟 公告日期：2026 / 11 / 11",
       "source": "台灣心肌梗塞學會",
@@ -1073,26 +1093,6 @@
       "date": null,
       "deadline": null,
       "url": "https://tamis.org.tw/activity/44/1287"
-    },
-    {
-      "id": "97cf3fd9afe8",
-      "title": "| 【悼 仁醫遠行】深切懷念本會傑出夥伴 朱志生醫師 公告日期：2026 / 10 / 18",
-      "source": "台灣心肌梗塞學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://tamis.org.tw/activity/44/1285"
-    },
-    {
-      "id": "3c8d70bf7496",
-      "title": "| 📣【TAMIS 超級心光大道－24首金曲】巡迴開唱：第十一首《另眼相看》📣 公告日期：2026 / 10 / 13",
-      "source": "台灣心肌梗塞學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://tamis.org.tw/activity/44/1284"
     },
     {
       "id": "32dbb30467e3",
@@ -3022,7 +3022,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=c51c784eb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=dec580870&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3032,7 +3032,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=c51c784eb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=dec580870&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3042,7 +3042,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=c51c784eb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=dec580870&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3052,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=c51c784eb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=dec580870&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3062,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=c51c784eb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=dec580870&_ss=r"
     },
     {
       "id": "715383a36e2a",
