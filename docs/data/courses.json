@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T03:36:20.092339+00:00",
-  "count": 355,
-  "course_count": 187,
+  "updated": "2026-12-19T11:27:44.820322+00:00",
+  "count": 352,
+  "course_count": 184,
   "news_count": 168,
   "items": [
     {
@@ -13,36 +13,6 @@
       "date": "2026-12-19",
       "deadline": null,
       "url": "https://jcmit2026.medinfo.org.tw/"
-    },
-    {
-      "id": "c75ab53df448",
-      "title": "雲嘉區聯合病例討論會",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-19",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28144"
-    },
-    {
-      "id": "3fefc21a4b01",
-      "title": "兒童人工智慧暨精準醫療學會冬季學術研討會",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-19",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28430"
-    },
-    {
-      "id": "4a927816cc75",
-      "title": "南區聯合病例討論會",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-19",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28138"
     },
     {
       "id": "6065c8e147d7",
@@ -3012,7 +2982,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=8dda4bf22&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=be712bc64&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3022,7 +2992,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=8dda4bf22&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=be712bc64&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3032,7 +3002,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=8dda4bf22&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=be712bc64&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3042,7 +3012,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=8dda4bf22&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=be712bc64&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3052,7 +3022,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=8dda4bf22&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=be712bc64&_ss=r"
     },
     {
       "id": "715383a36e2a",
