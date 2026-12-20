@@ -1,29 +1,9 @@
 {
-  "updated": "2026-12-19T23:48:03.207546+00:00",
+  "updated": "2026-12-20T03:17:31.175087+00:00",
   "count": 352,
   "course_count": 184,
   "news_count": 168,
   "items": [
-    {
-      "id": "62570103abc2",
-      "title": "JCMIT 2026 國際醫學資訊聯合研討會",
-      "source": "台灣醫學資訊學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-19",
-      "deadline": null,
-      "url": "https://jcmit2026.medinfo.org.tw/"
-    },
-    {
-      "id": "6065c8e147d7",
-      "title": "2026.12.19 台灣運動醫學學會年度工作坊",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-19",
-      "deadline": null,
-      "url": "https://forms.gle/2baLpvQBMTdRJLdf6"
-    },
     {
       "id": "f8a9622624b9",
       "title": "北區聯合病例討論會",
@@ -2975,54 +2955,54 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "25270ec14c56",
-      "title": "BloodBoxx™ Nesting Systems",
+      "id": "6d97b963ef23",
+      "title": "Mini Trauma Aid Kit (Mini-TAK)",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=1&_sid=26795a2fc&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=a8e8cbe2c&_ss=r"
     },
     {
-      "id": "e98a59a12ad9",
-      "title": "BloodBoxx™ EMS",
+      "id": "b19e6d367f80",
+      "title": "Saline Lock Kit",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=2&_sid=26795a2fc&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=a8e8cbe2c&_ss=r"
     },
     {
-      "id": "fe95ff73d75a",
-      "title": "Combat Application Tourniquet® (C-A-T®) Gen 7 - Genuine North American Rescue",
+      "id": "40b63028b17c",
+      "title": "TacMed™ Field Blood Transfusion Kit",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/combat-application-tourniquet-cat-tq-gen-7"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=a8e8cbe2c&_ss=r"
     },
     {
-      "id": "097f24caabd3",
-      "title": "READY WRAP™ Pressure Wrap — 4 in. × 50 in.",
+      "id": "4d680f23a2b4",
+      "title": "TacMed™ Pocket Medical",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/ready-wrap"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=a8e8cbe2c&_ss=r"
     },
     {
-      "id": "2b28b20e0e43",
-      "title": "SurSecur Nasopharyngeal Airway, – 28Fr",
+      "id": "d2c82641e992",
+      "title": "Medic Trauma Sheet Bag",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/sursecur-nasopharyngeal-airway-28fr"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=a8e8cbe2c&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3243,6 +3223,26 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
+    },
+    {
+      "id": "62570103abc2",
+      "title": "JCMIT 2026 國際醫學資訊聯合研討會",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-19",
+      "deadline": null,
+      "url": "https://jcmit2026.medinfo.org.tw/"
+    },
+    {
+      "id": "6065c8e147d7",
+      "title": "2026.12.19 台灣運動醫學學會年度工作坊",
+      "source": "台灣運動醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-19",
+      "deadline": null,
+      "url": "https://forms.gle/2baLpvQBMTdRJLdf6"
     },
     {
       "id": "e1e63adb03fc",
