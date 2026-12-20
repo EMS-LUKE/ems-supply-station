@@ -5,7 +5,7 @@
   <link>https://emsipbyluke.netlify.app</link>
   <description>自動彙整台灣及國際急救相關單位課程與最新消息</description>
   <language>zh-TW</language>
-  <lastBuildDate>Sun, 20 Dec 2026 03:17:31 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 11:35:50 +0000</lastBuildDate>
   <ttl>180</ttl>
   <item>
     <title>【課程】北區聯合病例討論會</title>
@@ -22,6 +22,14 @@
     <pubDate>2026-12-26</pubDate>
     <category>台灣急診醫學會 - 台灣學會</category>
     <description>【課程】急診外傷訓練(ETTC) 員榮醫療社團法人員榮醫院員生院區（來源：台灣急診醫學會）</description>
+  </item>
+  <item>
+    <title>【課程】台南區急診轉診聯合病例討論會 國立成功大學醫學院附設醫院</title>
+    <link>https://www.sem.org.tw/Activity/B/Details/33462</link>
+    <guid>https://www.sem.org.tw/Activity/B/Details/33462</guid>
+    <pubDate>2026-12-29</pubDate>
+    <category>台灣急診醫學會 - 台灣學會</category>
+    <description>【課程】台南區急診轉診聯合病例討論會 國立成功大學醫學院附設醫院（來源：台灣急診醫學會）</description>
   </item>
   <item>
     <title>【消息】轉知-疾管署 為提升M痘疫苗接種服務便利性，自116年1月1日起調整M痘疫苗皮下接種對象範圍。</title>
@@ -478,14 +486,6 @@
     <pubDate>None</pubDate>
     <category>台灣急救加護醫學會 - 台灣學會</category>
     <description>【消息】2027年年會廠商贊助方案（來源：台灣急救加護醫學會）</description>
-  </item>
-  <item>
-    <title>【消息】【國際會議】KSCCM-ACCC 2027- April 22 (Thu) - 23 (Fri), 2027 Songdo Convensia, Incheon, Korea</title>
-    <link>https://www.seccm.org.tw/orgNews/News_info.asp?/821.html#here</link>
-    <guid>https://www.seccm.org.tw/orgNews/News_info.asp?/821.html#here</guid>
-    <pubDate>None</pubDate>
-    <category>台灣急救加護醫學會 - 台灣學會</category>
-    <description>【消息】【國際會議】KSCCM-ACCC 2027- April 22 (Thu) - 23 (Fri), 2027 Songdo Convensia, Incheon, Korea（來源：台灣急救加護醫學會）</description>
   </item>
 </channel>
 </rss>

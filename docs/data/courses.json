@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:17:31.175087+00:00",
+  "updated": "2026-12-20T11:35:50.091560+00:00",
   "count": 352,
   "course_count": 184,
   "news_count": 168,
@@ -23,6 +23,16 @@
       "date": "2026-12-26",
       "deadline": null,
       "url": "https://www.sem.org.tw/Activity/B/Details/33508"
+    },
+    {
+      "id": "ab493659c5a7",
+      "title": "台南區急診轉診聯合病例討論會 國立成功大學醫學院附設醫院",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-29",
+      "deadline": "2026-12-29",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33462"
     },
     {
       "id": "87877b0708b0",
@@ -2962,7 +2972,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=a8e8cbe2c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=bcb4ef33c&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -2972,7 +2982,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=a8e8cbe2c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=bcb4ef33c&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -2982,7 +2992,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=a8e8cbe2c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=bcb4ef33c&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -2992,7 +3002,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=a8e8cbe2c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=bcb4ef33c&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -3002,7 +3012,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=a8e8cbe2c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=bcb4ef33c&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3343,16 +3353,6 @@
       "date": "2026-12-12",
       "deadline": null,
       "url": "https://miasan.com/event/wafa20261212/"
-    },
-    {
-      "id": "0695c9fdee04",
-      "title": "外傷繼續教育課程 急重症醫療中心與急診科",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-10",
-      "deadline": "2026-12-10",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33503"
     },
     {
       "id": "f68299fdd624",
