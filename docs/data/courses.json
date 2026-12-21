@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21T10:05:00.988456+00:00",
+  "updated": "2026-12-21T20:47:41.394516+00:00",
   "count": 353,
-  "course_count": 184,
-  "news_count": 169,
+  "course_count": 182,
+  "news_count": 171,
   "items": [
     {
       "id": "8b379f78f5f9",
@@ -2105,24 +2105,24 @@
       "url": "https://www.ntuh.gov.tw/ntuh/News.action?q_type=-1&q_itemCode=18247"
     },
     {
-      "id": "06ae84792eef",
-      "title": "四種語言的急救課｜2026 救護週東協廣場場次活動紀錄",
+      "id": "13992081a2b3",
+      "title": "成就卡偷偷改版，沒有公告。",
       "source": "臺灣愛陌生安全推廣協會",
       "cat": "台灣急救社群",
-      "type": "course",
+      "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/event-news/emsweek-2026-asean-square/"
+      "url": "https://www.hear-aed.com.tw/news/hearaed-updates/%e6%88%90%e5%b0%b1%e5%8d%a1%e5%81%b7%e5%81%b7%e6%94%b9%e7%89%88%ef%bc%8c%e6%b2%92%e6%9c%89%e5%85%ac%e5%91%8a%e3%80%82/"
     },
     {
-      "id": "e0853b7295cb",
-      "title": "2026 救在當下・臺中快閃 CPR｜四場活動圓滿落幕",
+      "id": "e0d67c4d7c19",
+      "title": "隨機應電 Lightning Drone AED｜2026總統盃黑客松卓越團隊】",
       "source": "臺灣愛陌生安全推廣協會",
       "cat": "台灣急救社群",
-      "type": "course",
+      "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/event-news/emsweek-2026-four-events/"
+      "url": "https://www.hear-aed.com.tw/news/hearaed-updates/%e9%9a%a8%e6%a9%9f%e6%87%89%e9%9b%bb-lightning-drone-aed%ef%bd%9c2026%e7%b8%bd%e7%b5%b1%e7%9b%83%e9%bb%91%e5%ae%a2%e6%9d%be%e5%8d%93%e8%b6%8a%e5%9c%98%e9%9a%8a%e3%80%91/"
     },
     {
       "id": "2369c388eeb7",
@@ -2975,26 +2975,6 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "6d97b963ef23",
-      "title": "Mini Trauma Aid Kit (Mini-TAK)",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=d25bf1029&_ss=r"
-    },
-    {
-      "id": "b19e6d367f80",
-      "title": "Saline Lock Kit",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=d25bf1029&_ss=r"
-    },
-    {
       "id": "40b63028b17c",
       "title": "TacMed™ Field Blood Transfusion Kit",
       "source": "Tactical Medicine Training & Equipment",
@@ -3002,27 +2982,47 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=d25bf1029&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=1&_sid=ac306393c&_ss=r"
     },
     {
-      "id": "4d680f23a2b4",
-      "title": "TacMed™ Pocket Medical",
+      "id": "150baf1a6b28",
+      "title": "Low Titer O Whole Blood Administration Set - LTOWB-V",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=d25bf1029&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=2&_sid=ac306393c&_ss=r"
     },
     {
-      "id": "d2c82641e992",
-      "title": "Medic Trauma Sheet Bag",
+      "id": "ad37ec9e265d",
+      "title": "Low Titer O Whole Blood Kit - LTOWB",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=d25bf1029&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=ac306393c&_ss=r"
+    },
+    {
+      "id": "25270ec14c56",
+      "title": "BloodBoxx™ Nesting Systems",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=4&_sid=ac306393c&_ss=r"
+    },
+    {
+      "id": "e98a59a12ad9",
+      "title": "BloodBoxx™ EMS",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=5&_sid=ac306393c&_ss=r"
     },
     {
       "id": "715383a36e2a",
