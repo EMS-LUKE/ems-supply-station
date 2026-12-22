@@ -1,19 +1,9 @@
 {
-  "updated": "2026-12-21T20:47:41.394516+00:00",
-  "count": 353,
-  "course_count": 182,
+  "updated": "2026-12-22T02:38:36.406521+00:00",
+  "count": 351,
+  "course_count": 180,
   "news_count": 171,
   "items": [
-    {
-      "id": "8b379f78f5f9",
-      "title": "《當災害發生在醫院》2020年美國佛蒙特大學醫學中心勒索軟體攻擊事件",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "news",
-      "date": "2026-12-21",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/12/2020.html"
-    },
     {
       "id": "f8a9622624b9",
       "title": "北區聯合病例討論會",
@@ -2975,6 +2965,26 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
+      "id": "6d97b963ef23",
+      "title": "Mini Trauma Aid Kit (Mini-TAK)",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=143a78626&_ss=r"
+    },
+    {
+      "id": "b19e6d367f80",
+      "title": "Saline Lock Kit",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=143a78626&_ss=r"
+    },
+    {
       "id": "40b63028b17c",
       "title": "TacMed™ Field Blood Transfusion Kit",
       "source": "Tactical Medicine Training & Equipment",
@@ -2982,17 +2992,17 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=1&_sid=ac306393c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=143a78626&_ss=r"
     },
     {
-      "id": "150baf1a6b28",
-      "title": "Low Titer O Whole Blood Administration Set - LTOWB-V",
+      "id": "4d680f23a2b4",
+      "title": "TacMed™ Pocket Medical",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=2&_sid=ac306393c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=143a78626&_ss=r"
     },
     {
       "id": "ad37ec9e265d",
@@ -3002,27 +3012,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=ac306393c&_ss=r"
-    },
-    {
-      "id": "25270ec14c56",
-      "title": "BloodBoxx™ Nesting Systems",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=4&_sid=ac306393c&_ss=r"
-    },
-    {
-      "id": "e98a59a12ad9",
-      "title": "BloodBoxx™ EMS",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=5&_sid=ac306393c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=5&_sid=143a78626&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3243,6 +3233,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
+    },
+    {
+      "id": "8b379f78f5f9",
+      "title": "《當災害發生在醫院》2020年美國佛蒙特大學醫學中心勒索軟體攻擊事件",
+      "source": "台灣緊急應變管理協會",
+      "cat": "台灣協會",
+      "type": "news",
+      "date": "2026-12-21",
+      "deadline": null,
+      "url": "https://temataiwan.blogspot.com/2026/12/2020.html"
     },
     {
       "id": "62570103abc2",
@@ -3513,26 +3513,6 @@
       "date": "2026-11-23",
       "deadline": null,
       "url": "https://temataiwan.blogspot.com/2026/11/blog-post_23.html"
-    },
-    {
-      "id": "fd39384774fc",
-      "title": "【聯甄課程】Taiwan Emergency & Critical Care Joint Symposium115.11.21台大醫學院103講堂",
-      "source": "台灣急救加護醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-21",
-      "deadline": null,
-      "url": "https://www.seccm.org.tw/news/acls_union_info.asp?/815.html#here"
-    },
-    {
-      "id": "8d8549fe22ae",
-      "title": "外傷登錄訓練課程－首次認證(中部場次)...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-21",
-      "deadline": null,
-      "url": "http://www.trauma.org.tw/active/index.asp?/31.html"
     }
   ]
 }
