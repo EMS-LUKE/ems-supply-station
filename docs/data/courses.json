@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T02:38:36.406521+00:00",
-  "count": 351,
-  "course_count": 180,
+  "updated": "2026-12-22T09:52:18.554105+00:00",
+  "count": 353,
+  "course_count": 182,
   "news_count": 171,
   "items": [
     {
@@ -395,6 +395,16 @@
       "url": "https://mttigertw.com/lectureInfo/188/"
     },
     {
+      "id": "615d5311fa70",
+      "title": "2027系統性文獻回顧與統合分析工作坊(春季班)─入門實作班｜從研究問題到森林圖",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-22",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list/view/91a3e2699f2334779f0e4db917535dbe"
+    },
+    {
       "id": "118739621fc7",
       "title": "2027/05/22-05/23 WFA兩天初階野外急救訓練(北部場)",
       "source": "米亞桑戶外中心",
@@ -423,6 +433,16 @@
       "date": "2027-05-22",
       "deadline": null,
       "url": "https://mttigertw.com/lectureInfo/189/"
+    },
+    {
+      "id": "36567ff0c6ba",
+      "title": "2027系統性文獻回顧與統合分析工作坊(春季班)─進階研習班｜從研究結果到可信證據",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-23",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list/view/d48a351c52be510af6b9e9b0fc466edb"
     },
     {
       "id": "cfec9e803ff5",
@@ -2965,54 +2985,54 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "6d97b963ef23",
-      "title": "Mini Trauma Aid Kit (Mini-TAK)",
+      "id": "25270ec14c56",
+      "title": "BloodBoxx™ Nesting Systems",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=143a78626&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=1&_sid=d877e52f1&_ss=r"
     },
     {
-      "id": "b19e6d367f80",
-      "title": "Saline Lock Kit",
+      "id": "e98a59a12ad9",
+      "title": "BloodBoxx™ EMS",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=143a78626&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=2&_sid=d877e52f1&_ss=r"
     },
     {
-      "id": "40b63028b17c",
-      "title": "TacMed™ Field Blood Transfusion Kit",
+      "id": "fe95ff73d75a",
+      "title": "Combat Application Tourniquet® (C-A-T®) Gen 7 - Genuine North American Rescue",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=143a78626&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/combat-application-tourniquet-cat-tq-gen-7"
     },
     {
-      "id": "4d680f23a2b4",
-      "title": "TacMed™ Pocket Medical",
+      "id": "097f24caabd3",
+      "title": "READY WRAP™ Pressure Wrap — 4 in. × 50 in.",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=143a78626&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/ready-wrap"
     },
     {
-      "id": "ad37ec9e265d",
-      "title": "Low Titer O Whole Blood Kit - LTOWB",
+      "id": "2b28b20e0e43",
+      "title": "SurSecur Nasopharyngeal Airway, – 28Fr",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=5&_sid=143a78626&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/sursecur-nasopharyngeal-airway-28fr"
     },
     {
       "id": "715383a36e2a",
