@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-23T01:03:43.392068+00:00",
-  "count": 355,
-  "course_count": 184,
-  "news_count": 171,
+  "updated": "2026-12-23T09:34:42.857857+00:00",
+  "count": 360,
+  "course_count": 188,
+  "news_count": 172,
   "items": [
     {
-      "id": "f8a9622624b9",
-      "title": "北區聯合病例討論會",
+      "id": "58a92dfec906",
+      "title": "【公告】第十六屆第四次會員大會暨第三十七次學術研討會暨第八次新生兒醫護研討會－理監事候選人登記及年會、優秀論文投稿開放中",
       "source": "台灣新生兒科醫學會",
       "cat": "台灣學會",
-      "type": "course",
+      "type": "news",
       "date": "2026-12-23",
       "deadline": null,
-      "url": "https://tsn-neonatology.com/event_content.aspx?id=28128"
+      "url": "https://tsn-neonatology.com/news_content.aspx?id=722"
     },
     {
       "id": "f40e310127a9",
@@ -335,6 +335,26 @@
       "url": "https://mttigertw.com/lectureInfo/188/"
     },
     {
+      "id": "247349a8ddae",
+      "title": "2027台灣實證醫學學會 初階實證工作坊 (大林慈濟醫院場)",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-04-24",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list/view/528f85e61085a9a305afbbbf73caef62"
+    },
+    {
+      "id": "0f5c21cd16ee",
+      "title": "2027/04/24(六)台灣實證醫學學會 初階實證工作坊 (大林慈濟醫院場)2026-12-22",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-04-24",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list"
+    },
+    {
       "id": "960e0b6cb693",
       "title": "2027/04/24-04/27 Bridge野外急救橋接急救訓練(北部場)",
       "source": "米亞桑戶外中心",
@@ -405,6 +425,26 @@
       "url": "https://www.tebma.org.tw/event/list/view/91a3e2699f2334779f0e4db917535dbe"
     },
     {
+      "id": "9d0695f8814f",
+      "title": "2027/05/22(六) 系統性文獻回顧與統合分析工作坊(春季班)─入門實作班2026-12-23",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-22",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list"
+    },
+    {
+      "id": "df20b61ff531",
+      "title": "2027/05/22-23(六+日)系統性文獻回顧與統合分析工作坊(春季班)─完整研習班（雙日全程）2026-12-23",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-22",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list"
+    },
+    {
       "id": "118739621fc7",
       "title": "2027/05/22-05/23 WFA兩天初階野外急救訓練(北部場)",
       "source": "米亞桑戶外中心",
@@ -453,6 +493,16 @@
       "date": "2027-05-23",
       "deadline": null,
       "url": "https://www.tebma.org.tw/event/list/view/d48a351c52be510af6b9e9b0fc466edb"
+    },
+    {
+      "id": "0fc9b71fdfb7",
+      "title": "2027/05/23(日)系統性文獻回顧與統合分析工作坊(春季班)─ 進階研習班2026-12-23",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-23",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list"
     },
     {
       "id": "cfec9e803ff5",
@@ -1075,34 +1125,34 @@
       "url": "https://tamis.org.tw/activity/44/1287"
     },
     {
-      "id": "6013f07e99f1",
-      "title": "置頂-★★★ 學會醫事課程開課一覽表 ★★★",
+      "id": "bdee085d04e6",
+      "title": "★★★ 學會醫事・長照課程開課一覽表 ★★★",
       "source": "臺灣醫事繼續教育學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=3"
+      "url": "https://www.tmed.com.tw/activity/event_news_detail.php?arg=akce0wJtj9x2XYNynNonaB9%2B99mIEbn0qjcYxL%2FMpdxB8RY4Zg"
     },
     {
-      "id": "d7214e0797a5",
-      "title": "置頂-★★★ 高雄中山、鳯山、路竹、台中教室長照課程開課一覽表 ★★★",
+      "id": "8a6ef88d1fe7",
+      "title": "★★★ 醫事課程開課一覽表 ★★★",
       "source": "臺灣醫事繼續教育學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=106"
+      "url": "https://www.tmed.com.tw/activity/event_news_detail.php?arg=bxUeglUxjNF2XYNynNonaB9%2B99qIEbn0qjcYxL%2FMpdxB8RY4Zg"
     },
     {
-      "id": "5de0abaf18c4",
-      "title": "置頂-課程錄取名單",
+      "id": "fa27e234fe40",
+      "title": "★★★ 長照高雄中山、鳯山、路竹、台中教室課程開課一覽表 ★★★",
       "source": "臺灣醫事繼續教育學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=48"
+      "url": "https://www.tmed.com.tw/activity/event_news_detail.php?arg=bkAZgwc7hYB2XYNynNonaB9%2B99uIEbn0qjcYxL%2FMpdxB8RY4Zg"
     },
     {
       "id": "db8e9410e3d6",
@@ -1285,14 +1335,14 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/1566e1e7c0074ce49a1263c49f041d2d"
     },
     {
-      "id": "bd588bd49cc7",
-      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf",
+      "id": "441199b418b9",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261223.pdf",
       "source": "臺灣燒傷暨傷口照護學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf"
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261223.pdf"
     },
     {
       "id": "e4aa49328311",
@@ -1303,6 +1353,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程簡章(招生附件)_20261104.pdf"
+    },
+    {
+      "id": "bd588bd49cc7",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf",
+      "source": "臺灣燒傷暨傷口照護學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf"
     },
     {
       "id": "ea8224f1c0a7",
@@ -1323,16 +1383,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.burn.org.tw/index.php/news/25-the-project/306-2026woundexpert-icw-"
-    },
-    {
-      "id": "aaea522b8f10",
-      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261203.pdf",
-      "source": "臺灣燒傷暨傷口照護學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261203.pdf"
     },
     {
       "id": "c3ad57b84ebf",
@@ -3005,54 +3055,54 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "a27c87f97314",
-      "title": "Individual Patrol Officer Kit (IPOK)",
+      "id": "ad37ec9e265d",
+      "title": "Low Titer O Whole Blood Kit - LTOWB",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=b8e753c6b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=1&_sid=6d598ee1b&_ss=r"
     },
     {
-      "id": "6d97b963ef23",
-      "title": "Mini Trauma Aid Kit (Mini-TAK)",
+      "id": "25270ec14c56",
+      "title": "BloodBoxx™ Nesting Systems",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=b8e753c6b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=2&_sid=6d598ee1b&_ss=r"
     },
     {
-      "id": "b19e6d367f80",
-      "title": "Saline Lock Kit",
+      "id": "e98a59a12ad9",
+      "title": "BloodBoxx™ EMS",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=b8e753c6b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=3&_sid=6d598ee1b&_ss=r"
     },
     {
-      "id": "e099f3dd4334",
-      "title": "TacMed™ Saline Lock Kit",
+      "id": "fe95ff73d75a",
+      "title": "Combat Application Tourniquet® (C-A-T®) Gen 7 - Genuine North American Rescue",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=b8e753c6b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/combat-application-tourniquet-cat-tq-gen-7"
     },
     {
-      "id": "4d680f23a2b4",
-      "title": "TacMed™ Pocket Medical",
+      "id": "097f24caabd3",
+      "title": "READY WRAP™ Pressure Wrap — 4 in. × 50 in.",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=b8e753c6b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/ready-wrap"
     },
     {
       "id": "715383a36e2a",
