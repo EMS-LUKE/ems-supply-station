@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T01:09:56.914418+00:00",
-  "count": 359,
-  "course_count": 188,
+  "updated": "2026-12-24T09:51:19.889584+00:00",
+  "count": 360,
+  "course_count": 189,
   "news_count": 171,
   "items": [
     {
@@ -163,6 +163,16 @@
       "date": "2027-01-23",
       "deadline": null,
       "url": "https://tsn-neonatology.com/event_content.aspx?id=28422"
+    },
+    {
+      "id": "1609ab9e3977",
+      "title": "基層未分化急症雙月會-第一場 社團法人台灣急診醫學會",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-01-26",
+      "deadline": "2027-01-26",
+      "url": "https://www.sem.org.tw/Activity/A/Details/33587"
     },
     {
       "id": "aefb188b6d23",
@@ -335,8 +345,8 @@
       "url": "https://www.tebma.org.tw/event/list/view/528f85e61085a9a305afbbbf73caef62"
     },
     {
-      "id": "0f5c21cd16ee",
-      "title": "2027/04/24(六)台灣實證醫學學會 初階實證工作坊 (大林慈濟醫院場)2026-12-22",
+      "id": "3bf196ec2417",
+      "title": "2027/04/24(六)初階實證工作坊 (大林慈濟醫院場)2026-12-22",
       "source": "台灣實證醫學學會",
       "cat": "台灣學會",
       "type": "course",
@@ -675,6 +685,16 @@
       "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/822.html#here"
     },
     {
+      "id": "768447cdc00c",
+      "title": "115年度重症醫學科專科甄試口試成績公告",
+      "source": "台灣急救加護醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/824.html#here"
+    },
+    {
       "id": "6d02db74e64d",
       "title": "【國際會議】KSCCM-ACCC 2027- April 22 (Thu) - 23 (Fri), 2027 Songdo Convensia, Incheon, Korea",
       "source": "台灣急救加護醫學會",
@@ -703,16 +723,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/819.html#here"
-    },
-    {
-      "id": "3826b68f876d",
-      "title": "【公告】部定專科「重症醫學科」相關事宜",
-      "source": "台灣急救加護醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/796.html#here"
     },
     {
       "id": "5976222d7829",
@@ -3052,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=b9084101b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=c0f3935b0&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3062,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=b9084101b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=c0f3935b0&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3072,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=b9084101b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=c0f3935b0&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -3082,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=b9084101b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=c0f3935b0&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3092,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=b9084101b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=c0f3935b0&_ss=r"
     },
     {
       "id": "715383a36e2a",
