@@ -1,19 +1,9 @@
 {
-  "updated": "2026-12-23T18:38:47.081684+00:00",
-  "count": 360,
+  "updated": "2026-12-24T01:09:56.914418+00:00",
+  "count": 359,
   "course_count": 188,
-  "news_count": 172,
+  "news_count": 171,
   "items": [
-    {
-      "id": "58a92dfec906",
-      "title": "【公告】第十六屆第四次會員大會暨第三十七次學術研討會暨第八次新生兒醫護研討會－理監事候選人登記及年會、優秀論文投稿開放中",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-23",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/news_content.aspx?id=722"
-    },
     {
       "id": "f40e310127a9",
       "title": "急診外傷訓練(ETTC) 員榮醫療社團法人員榮醫院員生院區",
@@ -3062,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=aa7a8abc1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=b9084101b&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3072,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=aa7a8abc1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=b9084101b&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3082,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=aa7a8abc1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=b9084101b&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -3092,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=aa7a8abc1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=b9084101b&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3102,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=aa7a8abc1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=b9084101b&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3323,6 +3313,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
+    },
+    {
+      "id": "58a92dfec906",
+      "title": "【公告】第十六屆第四次會員大會暨第三十七次學術研討會暨第八次新生兒醫護研討會－理監事候選人登記及年會、優秀論文投稿開放中",
+      "source": "台灣新生兒科醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-23",
+      "deadline": null,
+      "url": "https://tsn-neonatology.com/news_content.aspx?id=722"
     },
     {
       "id": "8b379f78f5f9",
@@ -3593,16 +3593,6 @@
       "date": "2026-11-24",
       "deadline": null,
       "url": "https://www.sem.org.tw/News/11/Details/1685"
-    },
-    {
-      "id": "072efc21eafd",
-      "title": "《當災害發生在醫院》發電機沒有壞，醫院卻被迫全面疏散",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "news",
-      "date": "2026-11-23",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/11/blog-post_23.html"
     }
   ]
 }
