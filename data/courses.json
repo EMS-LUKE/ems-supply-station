@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T09:51:19.889584+00:00",
-  "count": 360,
-  "course_count": 189,
+  "updated": "2026-12-24T18:17:42.174838+00:00",
+  "count": 361,
+  "course_count": 190,
   "news_count": 171,
   "items": [
     {
@@ -3062,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=c0f3935b0&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=67fc2dce4&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3072,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=c0f3935b0&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=67fc2dce4&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3082,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=c0f3935b0&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=67fc2dce4&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -3092,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=c0f3935b0&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=67fc2dce4&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3102,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=c0f3935b0&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=67fc2dce4&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3463,6 +3463,16 @@
       "date": "2026-12-12",
       "deadline": null,
       "url": "https://miasan.com/event/wafa20261212/"
+    },
+    {
+      "id": "44689c5d2776",
+      "title": "【1151219梯次】北區 初級救護技術員(EMT-1) 教育訓練 上課資訊",
+      "source": "中華緊急救護技術員協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": "2026-12-10",
+      "deadline": null,
+      "url": "https://www.emt.org.tw/temtaf/GpBulletinDtl?bulletin=20261210161025"
     },
     {
       "id": "f68299fdd624",
