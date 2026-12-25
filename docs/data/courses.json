@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24T18:17:42.174838+00:00",
-  "count": 361,
+  "updated": "2026-12-25T01:06:53.986926+00:00",
+  "count": 360,
   "course_count": 190,
-  "news_count": 171,
+  "news_count": 170,
   "items": [
     {
       "id": "f40e310127a9",
@@ -3062,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=67fc2dce4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=d9e6752c6&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3072,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=67fc2dce4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=d9e6752c6&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3082,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=67fc2dce4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=d9e6752c6&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -3092,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=67fc2dce4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=d9e6752c6&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3102,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=67fc2dce4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=d9e6752c6&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3603,16 +3603,6 @@
       "date": "2026-11-25",
       "deadline": null,
       "url": "https://temataiwan.blogspot.com/2026/11/blog-post_25.html"
-    },
-    {
-      "id": "7135e71afe6f",
-      "title": "公告AILS Training Course通過名單 (115.11.20~115.11.21)",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-24",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/11/Details/1685"
     }
   ]
 }
