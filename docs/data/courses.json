@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:06:53.986926+00:00",
+  "updated": "2026-12-25T09:52:31.598422+00:00",
   "count": 360,
   "course_count": 190,
   "news_count": 170,
@@ -3062,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=d9e6752c6&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=06315c246&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3072,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=d9e6752c6&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=06315c246&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3082,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=d9e6752c6&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=06315c246&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -3092,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=d9e6752c6&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=06315c246&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3102,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=d9e6752c6&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=06315c246&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3275,54 +3275,54 @@
       "url": "https://emj.bmj.com/content/43/Suppl_3"
     },
     {
-      "id": "a9fa21e4e2bc",
-      "title": "Geriatric trauma care: What you need to know",
+      "id": "b4753a0f5933",
+      "title": "Rhabdomyolysis: What you need to know",
       "source": "JTACS",
       "cat": "國際期刊/組織",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005135~geriatric-trauma-care-what-you-need-to-know"
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005141~rhabdomyolysis-what-you-need-to-know"
     },
     {
-      "id": "85776a5d499b",
-      "title": "Complications of angioembolization in trauma: What you need to know",
+      "id": "25cd67efc8b5",
+      "title": "Management of gastrointestinal oncologic emergencies for the acute care surgeon: What you need to know",
       "source": "JTACS",
       "cat": "國際期刊/組織",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005145~complications-of-angioembolization-in-trauma-what-you-need"
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005155~management-of-gastrointestinal-oncologic-emergencies-for-the"
     },
     {
-      "id": "127c86dffe5c",
-      "title": "Health care costs after operative versus nonoperative appendicitis management utilizing an administrative claims database",
+      "id": "130b7382c500",
+      "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients",
       "source": "JTACS",
       "cat": "國際期刊/組織",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005082~health-care-costs-after-operative-versus-nonoperative"
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005245~elsoaast-2026-grade-consensus-guideline-on-extracorporeal"
     },
     {
-      "id": "62683cfe9b0c",
-      "title": "Impact of utilization of temporary vascular shunts on outcomes in traumatic peripheral artery repairs: An 11-year review of the PROOVIT registry",
+      "id": "b2d73f8c62b7",
+      "title": "Diagnosis and management of blunt cerebrovascular injuries: A Western Trauma Association critical decisions algorithm",
       "source": "JTACS",
       "cat": "國際期刊/組織",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005116~impact-of-utilization-of-temporary-vascular-shunts-on"
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005197~diagnosis-and-management-of-blunt-cerebrovascular-injuries-a"
     },
     {
-      "id": "bd7b86482235",
-      "title": "Trends in length-of-stay per total body surface area burn in pediatric patients: A report from the pediatric injury and quality improvement collaborative",
+      "id": "cdeac58bea8e",
+      "title": "Nonoperative management of rib fractures results in a high incidence of nonunion and malunion",
       "source": "JTACS",
       "cat": "國際期刊/組織",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005062~nonoperative-management-of-rib-fractures-results-in-a-high"
     },
     {
       "id": "58a92dfec906",
