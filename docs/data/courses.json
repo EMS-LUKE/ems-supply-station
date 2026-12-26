@@ -1,19 +1,9 @@
 {
-  "updated": "2026-12-25T18:18:31.181764+00:00",
-  "count": 360,
-  "course_count": 190,
-  "news_count": 170,
+  "updated": "2026-12-26T00:55:37.450449+00:00",
+  "count": 358,
+  "course_count": 189,
+  "news_count": 169,
   "items": [
-    {
-      "id": "f40e310127a9",
-      "title": "急診外傷訓練(ETTC) 員榮醫療社團法人員榮醫院員生院區",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-26",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/Activity/B/Details/33508"
-    },
     {
       "id": "ab493659c5a7",
       "title": "台南區急診轉診聯合病例討論會 國立成功大學醫學院附設醫院",
@@ -3062,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=9cbfe2f05&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=bc6cb8ea9&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3072,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=9cbfe2f05&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=bc6cb8ea9&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3082,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=9cbfe2f05&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=bc6cb8ea9&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -3092,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=9cbfe2f05&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=bc6cb8ea9&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3102,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=9cbfe2f05&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=bc6cb8ea9&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3593,16 +3583,6 @@
       "date": "2026-11-26",
       "deadline": null,
       "url": "https://temataiwan.blogspot.com/2026/11/mindset-shift.html"
-    },
-    {
-      "id": "91ef89725b00",
-      "title": "從平面圖走向真實空間：韌性醫療演習的另一種設計方式",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "news",
-      "date": "2026-11-25",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/11/blog-post_25.html"
     }
   ]
 }
