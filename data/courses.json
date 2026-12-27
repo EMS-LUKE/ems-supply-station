@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-26T21:23:56.432934+00:00",
-  "count": 358,
-  "course_count": 189,
-  "news_count": 169,
+  "updated": "2026-12-27T03:57:05.325058+00:00",
+  "count": 356,
+  "course_count": 188,
+  "news_count": 168,
   "items": [
     {
       "id": "ab493659c5a7",
@@ -3052,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=9d549ae4f&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=a5385bc08&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3062,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=9d549ae4f&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=a5385bc08&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3072,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=9d549ae4f&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=a5385bc08&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -3082,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=9d549ae4f&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=a5385bc08&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3092,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=9d549ae4f&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=a5385bc08&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3563,26 +3563,6 @@
       "date": "2026-11-28",
       "deadline": null,
       "url": "https://www.formosa-adventure.com/product_description.php?PNo=99"
-    },
-    {
-      "id": "8143d94443e7",
-      "title": "115年急診超音波相關課程排程表 (115.11.26更新)",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-26",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/11/Details/1307"
-    },
-    {
-      "id": "8978eb57f821",
-      "title": "武裝衝突下的醫療救護：從技術訓練到思維轉換（Mindset Shift）",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "course",
-      "date": "2026-11-26",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/11/mindset-shift.html"
     }
   ]
 }
