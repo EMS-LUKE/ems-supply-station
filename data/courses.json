@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28T22:00:01.381784+00:00",
-  "count": 357,
-  "course_count": 188,
-  "news_count": 169,
+  "updated": "2026-12-29T05:39:57.941720+00:00",
+  "count": 355,
+  "course_count": 187,
+  "news_count": 168,
   "items": [
     {
       "id": "ab493659c5a7",
@@ -1115,6 +1115,16 @@
       "url": "https://tamis.org.tw/activity/44/1287"
     },
     {
+      "id": "1daefba72b13",
+      "title": "有關長照L2、L3課程完訓資格專案認列一事，詳內文說明",
+      "source": "臺灣醫事繼續教育學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=149"
+    },
+    {
       "id": "bdee085d04e6",
       "title": "★★★ 學會醫事・長照課程開課一覽表 ★★★",
       "source": "臺灣醫事繼續教育學會",
@@ -2095,6 +2105,16 @@
       "url": "https://www.anne.education/flippedcpr.html"
     },
     {
+      "id": "9215ddd87f3a",
+      "title": "活動訊息 （另開視窗）",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw/ntuch/activity"
+    },
+    {
       "id": "1a7323e30be9",
       "title": "2026母親節節慶關懷系列活動",
       "source": "臺大兒童醫院",
@@ -2133,26 +2153,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1086"
-    },
-    {
-      "id": "ed2ee3e5b76a",
-      "title": "「聽那裡說故事！」候診區說故事活動開跑囉！",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=771"
-    },
-    {
-      "id": "9215ddd87f3a",
-      "title": "活動訊息 （另開視窗）",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw/ntuch/activity"
     },
     {
       "id": "5fe5f71089fa",
@@ -3062,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=d580934a9&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=969e3094c&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3072,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=d580934a9&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=969e3094c&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3082,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=d580934a9&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=969e3094c&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3092,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=d580934a9&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=969e3094c&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -3102,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=5&_sid=d580934a9&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=5&_sid=969e3094c&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3553,26 +3553,6 @@
       "date": "2026-11-30",
       "deadline": "2026-11-30",
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/e6146e0283544650b14a8c73d6a07840"
-    },
-    {
-      "id": "c88c1e48ee93",
-      "title": "2026/11/28-11/29 WFA兩天初階野外急救訓練(北部場)",
-      "source": "米亞桑戶外中心",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": "2026-11-28",
-      "deadline": null,
-      "url": "https://miasan.com/event/wfa20261128/"
-    },
-    {
-      "id": "d4f2fc16cf15",
-      "title": "2026/11/28-11/29 WFA(Wilderness First- Aid)初級野外急救訓練",
-      "source": "小島探險",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": "2026-11-28",
-      "deadline": null,
-      "url": "https://www.formosa-adventure.com/product_description.php?PNo=99"
     }
   ]
 }
