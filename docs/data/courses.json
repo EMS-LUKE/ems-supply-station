@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T13:37:47.056911+00:00",
-  "count": 358,
+  "updated": "2026-12-30T21:06:48.586256+00:00",
+  "count": 356,
   "course_count": 186,
-  "news_count": 172,
+  "news_count": 170,
   "items": [
     {
       "id": "1c68f5007a50",
@@ -3082,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=19aae44bb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=3dbd1e95c&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3092,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=19aae44bb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=3dbd1e95c&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3102,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=19aae44bb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=3dbd1e95c&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3112,7 +3112,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=19aae44bb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=3dbd1e95c&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3122,7 +3122,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=19aae44bb&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=3dbd1e95c&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3455,16 +3455,6 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/9d86e6f7179a4ea180d5482eb5386762"
     },
     {
-      "id": "99d28180aab8",
-      "title": "【公告】學會年度關帳通知",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-15",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/news_content.aspx?id=717"
-    },
-    {
       "id": "b352b177549e",
       "title": "上課通知-115.12.13(日)Meet the Expert-CLEAR Asia Summit--Hyperlipidemia Management Forum",
       "source": "台灣家庭醫學醫學會",
@@ -3553,16 +3543,6 @@
       "date": "2026-12-03",
       "deadline": null,
       "url": "https://www.sem.org.tw/News/11/Details/1691"
-    },
-    {
-      "id": "8792af02499a",
-      "title": "【重要公告】115年11月1日繼續教育課程－護理積分申請注意事項",
-      "source": "台灣新生兒科醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-01",
-      "deadline": null,
-      "url": "https://tsn-neonatology.com/news_content.aspx?id=714"
     },
     {
       "id": "353a521b3d74",
