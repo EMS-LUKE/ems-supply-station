@@ -1,9 +1,39 @@
 {
-  "updated": "2026-12-30T04:39:14.427084+00:00",
-  "count": 355,
-  "course_count": 185,
-  "news_count": 170,
+  "updated": "2026-12-30T13:37:47.056911+00:00",
+  "count": 358,
+  "course_count": 186,
+  "news_count": 172,
   "items": [
+    {
+      "id": "1c68f5007a50",
+      "title": "115年度高級救護技術員(EMT-P)甄試初審合格名單",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1704"
+    },
+    {
+      "id": "cc572de07a22",
+      "title": "115年度EMT-P甄試筆試題目及答案",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1703"
+    },
+    {
+      "id": "0116fba055f1",
+      "title": "ICS與HICS有什麼不同？從事件指揮系統到醫院事件指揮系統",
+      "source": "台灣緊急應變管理協會",
+      "cat": "台灣協會",
+      "type": "news",
+      "date": "2026-12-30",
+      "deadline": null,
+      "url": "https://temataiwan.blogspot.com/2026/12/icshics.html"
+    },
     {
       "id": "87877b0708b0",
       "title": "轉知-疾管署 為提升M痘疫苗接種服務便利性，自116年1月1日起調整M痘疫苗皮下接種對象範圍。",
@@ -2095,6 +2125,16 @@
       "url": "https://www.anne.education/flippedcpr.html"
     },
     {
+      "id": "9215ddd87f3a",
+      "title": "活動訊息 （另開視窗）",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw/ntuch/activity"
+    },
+    {
       "id": "1a7323e30be9",
       "title": "2026母親節節慶關懷系列活動",
       "source": "臺大兒童醫院",
@@ -2133,16 +2173,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1086"
-    },
-    {
-      "id": "9215ddd87f3a",
-      "title": "活動訊息 （另開視窗）",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw/ntuch/activity"
     },
     {
       "id": "5fe5f71089fa",
@@ -3052,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=b9a2d29bd&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=19aae44bb&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3062,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=b9a2d29bd&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=19aae44bb&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3072,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=b9a2d29bd&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=19aae44bb&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3082,7 +3112,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=b9a2d29bd&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=19aae44bb&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3092,7 +3122,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=b9a2d29bd&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=19aae44bb&_ss=r"
     },
     {
       "id": "715383a36e2a",
