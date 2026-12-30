@@ -1,19 +1,9 @@
 {
-  "updated": "2026-12-29T21:47:50.123779+00:00",
-  "count": 356,
-  "course_count": 186,
+  "updated": "2026-12-30T04:39:14.427084+00:00",
+  "count": 355,
+  "course_count": 185,
   "news_count": 170,
   "items": [
-    {
-      "id": "ab493659c5a7",
-      "title": "台南區急診轉診聯合病例討論會 國立成功大學醫學院附設醫院",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-29",
-      "deadline": "2026-12-29",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33462"
-    },
     {
       "id": "87877b0708b0",
       "title": "轉知-疾管署 為提升M痘疫苗接種服務便利性，自116年1月1日起調整M痘疫苗皮下接種對象範圍。",
@@ -3062,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=71b05f83d&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=b9a2d29bd&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3072,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=71b05f83d&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=b9a2d29bd&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3082,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=71b05f83d&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=b9a2d29bd&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3092,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=71b05f83d&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=b9a2d29bd&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3102,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=71b05f83d&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=b9a2d29bd&_ss=r"
     },
     {
       "id": "715383a36e2a",
