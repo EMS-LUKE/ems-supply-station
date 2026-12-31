@@ -1,9 +1,29 @@
 {
-  "updated": "2026-12-31T01:40:20.321972+00:00",
-  "count": 355,
-  "course_count": 186,
-  "news_count": 169,
+  "updated": "2026-12-31T10:09:29.131283+00:00",
+  "count": 357,
+  "course_count": 187,
+  "news_count": 170,
   "items": [
+    {
+      "id": "9ced6f8e85c1",
+      "title": "【ATLS報名】116年度「再認證」課程報名資訊（含報名表）115.12.31更新...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-31",
+      "deadline": null,
+      "url": "http://www.trauma.org.tw/news/index.asp?/95.html"
+    },
+    {
+      "id": "0314927cbb24",
+      "title": "【ATLS報名】116年度「一般課程」課程報名資訊（含報名表）115.12.31更新...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-31",
+      "deadline": null,
+      "url": "http://www.trauma.org.tw/news/index.asp?/94.html"
+    },
     {
       "id": "87877b0708b0",
       "title": "轉知-疾管署 為提升M痘疫苗接種服務便利性，自116年1月1日起調整M痘疫苗皮下接種對象範圍。",
@@ -313,6 +333,16 @@
       "date": "2027-03-27",
       "deadline": null,
       "url": "https://mttigertw.com/lectureInfo/188/"
+    },
+    {
+      "id": "0e02081104d6",
+      "title": "【活動預告】116年度夏季學術研討會論文摘要投稿，預計116/4/1~5/3收件，歡迎踴躍參加！",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2027-04-01",
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/81e2acec9d9a4a4385b15543b1a0eee7"
     },
     {
       "id": "247349a8ddae",
@@ -743,16 +773,6 @@
       "date": null,
       "deadline": null,
       "url": "http://www.trauma.org.tw/news/index.asp?/99.html"
-    },
-    {
-      "id": "756917ce00ef",
-      "title": "【ATLS報名】116年度「再認證」課程報名資訊（含報名表）...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "http://www.trauma.org.tw/news/index.asp?/95.html"
     },
     {
       "id": "c63b489c6ca5",
@@ -1225,54 +1245,54 @@
       "url": "https://www.medinfo.org.tw"
     },
     {
-      "id": "fc757f8ea3f1",
-      "title": "115年家庭醫師整合性照護計畫暨115年地區醫院全人全社區照護計畫訓練課程",
+      "id": "9d27cfe42e83",
+      "title": "家庭醫學與基層醫療（月刊）通訊積分11512",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/928bef7953b94372a03205a8654a5a6a"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/990f695f7af946948e0ffbbdc0761e2f"
     },
     {
-      "id": "e1126a7857bd",
-      "title": "家庭醫學與基層醫療（月刊）通訊積分11511",
+      "id": "ef08a762fac4",
+      "title": "中西整合MASH脂肪肝診斷與治療新知研討會",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/daefd58290b7468884e53bfdc4996553"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/8f4cd9e65f7140cca3a32f52731d272f"
     },
     {
-      "id": "aa7fdbf6d622",
-      "title": "115年繼續教育-下",
+      "id": "330e27a55037",
+      "title": "《男性治療教學》血小板凍晶 x 能量震波實戰課程",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/3dfe4bddd45c42c5b5caea61b520701e"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/d20be5fb11944d2db060f3f7013fff41"
     },
     {
-      "id": "ec8d9480f679",
-      "title": "115年度老人及癌症醫療照護研討會(12)",
+      "id": "e106bbb35c4b",
+      "title": "社團法人臺中市大臺中醫師公會 1月學術演講會",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/030ac82b14fd4c898714b67465df3df1"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/c6e5e62ba6044e969ef2208b1803f9de"
     },
     {
-      "id": "29b4aef15b62",
-      "title": "「兒童氣喘治療2026」研討會",
+      "id": "b14562c94a3e",
+      "title": "彰化縣醫師公會醫師繼續教育課程",
       "source": "台灣家庭醫學醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/c9826456675a47cb9f29c53e7f308850"
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/edu/scheduleInfo1/schedule/b91fb5526d7947f28b006eea96cb6f53"
     },
     {
       "id": "66c5583e6cfa",
@@ -1305,6 +1325,16 @@
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/0e00976c95ae444c976c7ad92105cee0"
     },
     {
+      "id": "d7f063a4cef4",
+      "title": "「綠色家庭醫師認證課程」之線上課程連結",
+      "source": "台灣家庭醫學醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/7348457b17564062949440f063f570c7"
+    },
+    {
       "id": "b07ebbf8ce9b",
       "title": "【課前通知】115年家庭醫師整合性照護計畫暨地區醫院全人全社區照護計畫訓練課程-高醫-專業教育-12/20場次",
       "source": "台灣家庭醫學醫學會",
@@ -1313,16 +1343,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/a1701ccf1f894ff48a34c304021ec801"
-    },
-    {
-      "id": "2c31c32c3fc2",
-      "title": "歡迎報名參加116年「戒菸服務教育訓練課程」",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/1566e1e7c0074ce49a1263c49f041d2d"
     },
     {
       "id": "441199b418b9",
@@ -3052,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=93f33bbb4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=c1b056188&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3062,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=93f33bbb4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=c1b056188&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3072,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=93f33bbb4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=c1b056188&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3082,7 +3102,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=93f33bbb4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=c1b056188&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3092,7 +3112,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=93f33bbb4&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=c1b056188&_ss=r"
     },
     {
       "id": "715383a36e2a",
