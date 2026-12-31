@@ -1,39 +1,9 @@
 {
-  "updated": "2026-12-30T21:06:48.586256+00:00",
-  "count": 356,
+  "updated": "2026-12-31T01:40:20.321972+00:00",
+  "count": 355,
   "course_count": 186,
-  "news_count": 170,
+  "news_count": 169,
   "items": [
-    {
-      "id": "1c68f5007a50",
-      "title": "115年度高級救護技術員(EMT-P)甄試初審合格名單",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-30",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/11/Details/1704"
-    },
-    {
-      "id": "cc572de07a22",
-      "title": "115年度EMT-P甄試筆試題目及答案",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-30",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/11/Details/1703"
-    },
-    {
-      "id": "0116fba055f1",
-      "title": "ICS與HICS有什麼不同？從事件指揮系統到醫院事件指揮系統",
-      "source": "台灣緊急應變管理協會",
-      "cat": "台灣協會",
-      "type": "news",
-      "date": "2026-12-30",
-      "deadline": null,
-      "url": "https://temataiwan.blogspot.com/2026/12/icshics.html"
-    },
     {
       "id": "87877b0708b0",
       "title": "轉知-疾管署 為提升M痘疫苗接種服務便利性，自116年1月1日起調整M痘疫苗皮下接種對象範圍。",
@@ -3082,7 +3052,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=3dbd1e95c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=93f33bbb4&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -3092,7 +3062,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=3dbd1e95c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=93f33bbb4&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -3102,7 +3072,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=3dbd1e95c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=93f33bbb4&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -3112,7 +3082,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=3dbd1e95c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=93f33bbb4&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -3122,7 +3092,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=3dbd1e95c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=93f33bbb4&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -3345,6 +3315,36 @@
       "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005062~nonoperative-management-of-rib-fractures-results-in-a-high"
     },
     {
+      "id": "1c68f5007a50",
+      "title": "115年度高級救護技術員(EMT-P)甄試初審合格名單",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1704"
+    },
+    {
+      "id": "cc572de07a22",
+      "title": "115年度EMT-P甄試筆試題目及答案",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1703"
+    },
+    {
+      "id": "0116fba055f1",
+      "title": "ICS與HICS有什麼不同？從事件指揮系統到醫院事件指揮系統",
+      "source": "台灣緊急應變管理協會",
+      "cat": "台灣協會",
+      "type": "news",
+      "date": "2026-12-30",
+      "deadline": null,
+      "url": "https://temataiwan.blogspot.com/2026/12/icshics.html"
+    },
+    {
       "id": "58a92dfec906",
       "title": "【公告】第十六屆第四次會員大會暨第三十七次學術研討會暨第八次新生兒醫護研討會－理監事候選人登記及年會、優秀論文投稿開放中",
       "source": "台灣新生兒科醫學會",
@@ -3553,16 +3553,6 @@
       "date": "2026-12-01",
       "deadline": null,
       "url": "https://temataiwan.blogspot.com/2026/12/hva.html"
-    },
-    {
-      "id": "f4e522d202de",
-      "title": "轉知 衛福部疾管署-公費流感抗病毒藥劑擴大使用條件適用期限延長至115年11月30日止",
-      "source": "台灣家庭醫學醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-11-30",
-      "deadline": "2026-11-30",
-      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/news_news/article/e6146e0283544650b14a8c73d6a07840"
     }
   ]
 }
